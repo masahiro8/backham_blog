@@ -20,6 +20,7 @@ mdファイル作成（hello-world部分がURLのパスになる）
 `$ hugo new posts/hello-world.md`
 
 生成されたmarkdownファイルに記事を書く。
+
 - 生成されるデフォルトmdは `/archetypes/default.md` を編集
 
 ### リンク挿入
@@ -73,6 +74,6 @@ config.tomlを編集
 
 `config.toml` にいろんな設定項目あります。
 
-cssは /theme/使っているテーマdir/assets
+cssは `/theme/使っているテーマdir/assets`
 
 
