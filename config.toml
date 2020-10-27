@@ -1,4 +1,4 @@
-baseurl = "https://backham.me/blog"
+baseurl = "https://blog.backham.me"
 title = "バッカムブログ"
 languageCode = "ja"
 hasCJKLanguage = "true"
