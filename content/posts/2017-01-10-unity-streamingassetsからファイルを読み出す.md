@@ -1,0 +1,29 @@
+---
+title: Unity StreamingAssetsからファイルを読み出す
+author: david
+type: post
+date: 2017-01-09T17:07:54+00:00
+url: /2017/01/10/unity-streamingassetsからファイルを読み出す/
+categories:
+  - unity
+  - 備忘録
+  - 未分類
+
+---
+Streaming Assets で iOSとAndroidの違いにハマったのでメモ。
+
+```
+string FilePath;
+#if UNITY_IPHONE
+  FilePath = Application.dataPath + "/Raw/" + filename;
+#else
+  string fullPath = "jar:file://" + Application.dataPath + "/!/assets/" + filename;
+  WWW www = new WWW (fullPath);
+    while (!www.isDone) {
+  }
+  FilePath = Application.persistentDataPath + filename;
+  File.WriteAllBytes (toPath,www.bytes);
+#endif
+```
+
+iOSはそのままパスからファイル読み込みできるけど、Androidは一度Application.persistentDataPathにコピーしてから開かないといけない。
