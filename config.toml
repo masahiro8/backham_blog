@@ -13,7 +13,7 @@ googleAnalytics = "UA-52997145-1" # Enable Google Analytics by entering your tra
   avatar = "vrmonkey_1024_square-150x150.png"
 
 [permalinks]
-  posts = "/:year/:month/:day/:title/"
+  posts = "/:year/:month/:day/:slug/"
 
 [Params]
   subtitle = "" # Deprecated in favor of .Site.Params.logo.subtitle
