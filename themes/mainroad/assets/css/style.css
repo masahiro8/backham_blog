@@ -676,6 +676,18 @@ button:not(:-moz-focusring):focus > .menu__btn-title {
 	text-decoration: underline;
 }
 
+.content h1,
+.content h2 {
+	margin-top: 3rem;
+}
+
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+	margin-top: 2rem;
+}
+
 .content .alignnone {
 	display: block;
 	margin: 20px 0;
@@ -728,7 +740,8 @@ button:not(:-moz-focusring):focus > .menu__btn-title {
 
 .post__footer {
 	margin-top: 20px;
-	margin-top: 1.25rem;
+	margin-top: 3.25rem;
+	margin-bottom: 4.25rem;
 }
 
 /* Post tags */
