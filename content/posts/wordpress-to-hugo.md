@@ -6,7 +6,7 @@ slug: "wordpress-to-hugo"
 date: 2020-10-28T10:37:05+09:00
 draft: false
 categories: ["netlify", "wordpress", "hugo", "google search console"]
-image: "hugo-logo.png"
+images: ["/images/hugo-logo.png"]
 tags: ["netlify", "hugo"]
 ---
 

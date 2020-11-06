@@ -6,7 +6,7 @@ slug: "hugo-shortcode"
 date: 2020-10-28T16:24:46+09:00
 draft: false
 categories: ["hugo"]
-image: "hugo-logo.png"
+images: ["/images/hugo-logo.png"]
 tags: ["hugo"]
 ---
 
