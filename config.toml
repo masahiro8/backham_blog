@@ -35,6 +35,7 @@ googleAnalytics = "UA-52997145-1" # Enable Google Analytics by entering your tra
   googleFontsLink = "https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700" # Load Google Fonts
   customCSS = ["css/custom.css"] # Include custom CSS files
   customJS = ["js/custom.js"] # Include custom JS files
+  images = ["vrmonkey_1024_square-150x150.png"] # OGP, twitter card用のデフォルト画像
 
 [Params.style.vars]
   highlightColor = "#aaa" # Override color vars in style.css
@@ -67,8 +68,8 @@ googleAnalytics = "UA-52997145-1" # Enable Google Analytics by entering your tra
 # [Params.widgets.social]
 #   # Enable parts of social widget
 #   facebook = "username"
-#   twitter = "username"
-#   instagram = "username"
+  twitter = "backhamInfo"
+  instagram = "backhamInfo"
 #   linkedin = "username"
 #   telegram = "username"
 #   github = "username"

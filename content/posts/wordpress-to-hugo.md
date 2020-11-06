@@ -6,7 +6,7 @@ slug: "wordpress-to-hugo"
 date: 2020-10-28T10:37:05+09:00
 draft: false
 categories: ["netlify", "wordpress", "hugo", "google search console"]
-image: ""
+image: "hugo-logo.png"
 tags: ["netlify", "hugo"]
 ---
 
@@ -16,6 +16,8 @@ tags: ["netlify", "hugo"]
 
 
 ## hugoとは
+
+{{< figure src="/images/hugo-logo.png" alt="hugo" >}}
 
 https://gohugo.io/
 
