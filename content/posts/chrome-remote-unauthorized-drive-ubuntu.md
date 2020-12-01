@@ -1,13 +1,13 @@
 ---
-title: "Ubuntuで外付けドライブが操作できなくなったらchorme remote desktopが怪しい"
+title: "Ubuntuで外付けドライブが操作できなくなったらchrome remote desktopが怪しい"
 date: 2020-12-01T12:25:33+09:00
 type: post
 description: "not authorized to perform operation が出たらchrome-remote-desktopを止めてからマウントする"
 slug: "chrome-remote-unauthorized-drive-ubuntu"
 draft: false
-categories: ["chorme remote desktop", "ubuntu"]
+categories: ["chrome remote desktop", "ubuntu"]
 images: ["/images/not_authorized.png"]
-tags: ["chorme remote desktop", "ubuntu"]
+tags: ["chrome remote desktop", "ubuntu"]
 ---
 リモートワークが増えてchrome remote desktopの利用頻度も上がってる今日このごろですが、ubuntuにつないでいた外付けメディアが急に操作できなくなったりしませんか？
 
