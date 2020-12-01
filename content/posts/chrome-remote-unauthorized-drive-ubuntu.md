@@ -21,6 +21,6 @@ tags: ["chrome remote desktop", "ubuntu"]
 
 マウント、アンマウントなどをする
 
-`/opt/google/chrome-remote-desktop/chrome-remote-desktop --start"`
+`/opt/google/chrome-remote-desktop/chrome-remote-desktop --start`
 
 メディアを使えるようになりました。
