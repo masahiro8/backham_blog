@@ -7,7 +7,7 @@ date: 2020-10-28T16:24:46+09:00
 draft: false
 tags: ["hugo"]
 images: ["/images/hugo-logo.png"]
-categories: ["hugo"]
+categories: ["技術系"]
 ---
 
 hugoに動画やコードを埋め込む時はショートコードを使います。ショートコードは、組み込み、またはカスタムのテンプレートを呼び出すシンプルなスニペットです。

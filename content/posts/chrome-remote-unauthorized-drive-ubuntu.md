@@ -7,7 +7,7 @@ slug: "chrome-remote-unauthorized-drive-ubuntu"
 draft: false
 tags: ["chrome remote desktop", "ubuntu"]
 images: ["/images/not_authorized.png"]
-categories: ["chrome remote desktop", "ubuntu"]
+categories: ["技術系"]
 ---
 リモートワークが増えてchrome remote desktopの利用頻度も上がってる今日このごろですが、ubuntuにつないでいた外付けメディアが急に操作できなくなったりしませんか？
 

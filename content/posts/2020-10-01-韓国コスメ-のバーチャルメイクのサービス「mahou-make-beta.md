@@ -4,9 +4,13 @@ author: david
 type: post
 date: 2020-10-01T10:06:16+00:00
 url: /2020/10/01/韓国コスメ-のバーチャルメイクのサービス「mahou-make-beta/
+categories:
+  - 技術系
+  - PR
 tags:
-  - 未分類
-format: audio
+  - AR
+  - リリース
+  - mahoumake
 
 ---
 こんにちは、バッカムではARや機械学習を使った開発をいろいろやってます。最近だと[このアプリ](https://apps.apple.com/us/app/id1526411199)とか[このARサービス](https://ap.kanebocos.net/measure/article/2001_ar-massage.html)とかを開発をしました。フロントエンドはもちろん、最近のコロナ禍でVRの開発もいろいろとやらせていただいてます。

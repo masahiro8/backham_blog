@@ -4,9 +4,12 @@ author: david
 type: post
 date: 2019-12-18T08:13:16+00:00
 url: /2019/12/18/bitbucket-webhooksでvueプロジェクトのデプロイとビルドを自動/
+categories:
+  - 技術系
 tags:
   - git
-  - javascript
+  - bitbucket
+  - webhooks
   - node
   - vue
 

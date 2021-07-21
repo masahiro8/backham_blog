@@ -4,8 +4,10 @@ author: david
 type: post
 date: 2020-05-18T08:15:50+00:00
 url: /2020/05/18/permissions-api-でパーミッションのリクエストは出来ない/
+categories:
+  - 技術系
 tags:
-  - javascript
+  - "'Permissions API'"
 
 ---
 ブラウザでカメラを使う場合にシステムから使用許可の確認ダイアログが表示されます。iOS safariは毎回表示されるがAndroidのchromeは１度承認または否認すると設定を保持していて、再度明示的に許可確認ダイアログを表示することは出来ない。

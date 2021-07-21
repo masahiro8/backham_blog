@@ -5,6 +5,8 @@ type: post
 date: 2020-06-12T02:29:17+00:00
 draft: true
 url: /?p=816
+categories:
+  - 技術系
 tags:
   - android
   - flutter

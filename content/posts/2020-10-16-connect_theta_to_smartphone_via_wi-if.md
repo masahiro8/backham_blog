@@ -7,8 +7,9 @@ url: /2020/10/16/connect_theta_to_smartphone_via_wi-if/
 tags:
   - android
   - ios
-categories:
   - THETA
+categories:
+  - 技術系
 
 ---
 

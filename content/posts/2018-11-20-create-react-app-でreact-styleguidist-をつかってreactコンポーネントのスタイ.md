@@ -4,10 +4,11 @@ author: david
 type: post
 date: 2018-11-20T03:59:05+00:00
 url: /2018/11/20/create-react-app-でreact-styleguidist-をつかってreactコンポーネントのスタイ/
+categories:
+  - 技術系
 tags:
   - javascript
   - react
-  - 未分類
 
 ---
 先日スタートアップカフェコザで行ったセッション（[コンポーネント指向UI開発で学ぶReact入門 沖縄フロントエンド塾 in スタートアップカフェコザ](https://connpass.com/event/107725/)）で紹介したReactコンポーネントのスタイルガイドの作成を記載します。  
