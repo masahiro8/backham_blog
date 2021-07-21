@@ -5,6 +5,8 @@ type: post
 date: 2018-01-24T04:06:39+00:00
 url: /2018/01/24/virtualboxnpmwebpackbrowsersync-windows10で突如browser-syncでexternalで接続できなくなった/
 categories:
+  - 技術系
+tags:
   - npm
 
 ---

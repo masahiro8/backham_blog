@@ -5,7 +5,11 @@ type: post
 date: 2016-12-02T07:34:54+00:00
 url: /2016/12/02/ローポリー・アクションゲーム「ringninja」リリースし/
 categories:
-  - 未分類
+  - 技術系
+  - PR
+tags:
+  - リリース
+  - ゲーム
 
 ---
 <!-- {{< figure class="aligncenter" src="http://backham.me/press/images/ringninja/ringninja_appicon.png" alt="" >}} -->

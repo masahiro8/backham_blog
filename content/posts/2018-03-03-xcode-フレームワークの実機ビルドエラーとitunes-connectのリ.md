@@ -5,6 +5,8 @@ type: post
 date: 2018-03-03T08:22:12+00:00
 url: /2018/03/03/xcode-フレームワークの実機ビルドエラーとitunes-connectのリ/
 categories:
+  - 技術系
+tags:
   - itunes connect
   - xcode
 

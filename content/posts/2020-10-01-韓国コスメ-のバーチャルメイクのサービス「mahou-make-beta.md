@@ -4,7 +4,7 @@ author: david
 type: post
 date: 2020-10-01T10:06:16+00:00
 url: /2020/10/01/韓国コスメ-のバーチャルメイクのサービス「mahou-make-beta/
-categories:
+tags:
   - 未分類
 format: audio
 

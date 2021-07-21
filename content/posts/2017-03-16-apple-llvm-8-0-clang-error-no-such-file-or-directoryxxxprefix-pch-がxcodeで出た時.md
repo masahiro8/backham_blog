@@ -5,6 +5,8 @@ type: post
 date: 2017-03-16T10:35:30+00:00
 url: /2017/03/16/apple-llvm-8-0-clang-error-no-such-file-or-directoryxxxprefix-pch-がxcodeで出た時/
 categories:
+  - 技術系
+tags:
   - unity
   - xcode
   - 備忘録

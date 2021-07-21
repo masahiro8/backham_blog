@@ -4,7 +4,7 @@ author: david
 type: post
 date: 2020-02-29T04:30:33+00:00
 url: /2020/02/29/dockerでmysqlにリストア/
-categories:
+tags:
   - docker
 
 ---

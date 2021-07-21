@@ -5,6 +5,8 @@ type: post
 date: 2018-05-08T02:21:23+00:00
 url: /2018/05/08/realsense-d415-を使ってunityで、モーションを取るまでのセット/
 categories:
+  - 技術系
+tags:
   - unity
 
 ---

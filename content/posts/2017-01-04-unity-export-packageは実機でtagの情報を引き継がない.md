@@ -5,6 +5,8 @@ type: post
 date: 2017-01-04T11:30:12+00:00
 url: /2017/01/04/unity-export-packageは実機でtagの情報を引き継がない/
 categories:
+  - 技術系
+tags:
   - unity
   - 備忘録
 

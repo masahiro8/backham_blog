@@ -5,8 +5,9 @@ type: post
 date: 2018-01-18T20:33:36+00:00
 url: /2018/01/19/xcodeでlipo-error-の解決方法/
 categories:
+  - 技術系
+tags:
   - xcode
-  - 未分類
 
 ---
 Build Settings > Build Active Architecture Only > Yes

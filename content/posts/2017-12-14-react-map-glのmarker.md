@@ -5,6 +5,8 @@ type: post
 date: 2017-12-14T01:43:29+00:00
 url: /2017/12/14/react-map-glのmarker/
 categories:
+  - 技術系
+tags:
   - react
 
 ---

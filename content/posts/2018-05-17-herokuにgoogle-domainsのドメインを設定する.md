@@ -5,6 +5,8 @@ type: post
 date: 2018-05-17T00:35:05+00:00
 url: /2018/05/17/herokuにgoogle-domainsのドメインを設定する/
 categories:
+  - 技術系
+tags:
   - google domains
   - heroku
 

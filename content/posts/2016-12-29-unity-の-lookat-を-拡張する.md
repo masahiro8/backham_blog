@@ -5,6 +5,8 @@ type: post
 date: 2016-12-29T08:00:51+00:00
 url: /2016/12/29/unity-の-lookat-を-拡張する/
 categories:
+  - 技術系
+tags:
   - unity
 
 ---

@@ -5,6 +5,8 @@ type: post
 date: 2018-06-01T09:47:18+00:00
 url: /2018/06/01/herokuでsendgridのアドオンを設定するのにハマったので備/
 categories:
+  - 技術系
+tags:
   - heroku
   - sendgrid
 

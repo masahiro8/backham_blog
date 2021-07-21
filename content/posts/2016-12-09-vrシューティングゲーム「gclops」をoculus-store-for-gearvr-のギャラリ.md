@@ -5,6 +5,8 @@ type: post
 date: 2016-12-09T07:32:43+00:00
 url: /2016/12/09/vrシューティングゲーム「gclops」をoculus-store-for-gearvr-のギャラリ/
 categories:
+  - 技術系
+tags:
   - GearVR
   - unity
   - VR

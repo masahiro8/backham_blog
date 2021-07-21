@@ -5,6 +5,8 @@ type: post
 date: 2018-01-15T04:52:01+00:00
 url: /2018/01/15/unityでiosのビルドをしてxcodeでアーカイブするときによ/
 categories:
+  - 技術系
+tags:
   - unity
   - xcode
 

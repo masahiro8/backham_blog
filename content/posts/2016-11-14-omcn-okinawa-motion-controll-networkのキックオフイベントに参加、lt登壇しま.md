@@ -5,7 +5,9 @@ type: post
 date: 2016-11-13T23:42:41+00:00
 url: /2016/11/14/omcn-okinawa-motion-controll-networkのキックオフイベントに参加、lt登壇しま/
 categories:
-  - 未分類
+  - PR
+ tags:
+  - イベント
 
 ---
 11月13日にOMCN(Okinawa Motion Controll Network)というセンサーやデバイスを使って色々活動している人たちが沖縄にも拠点を作る ということでそのキックオフイベントに参加してきました。

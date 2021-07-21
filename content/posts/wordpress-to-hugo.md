@@ -5,9 +5,9 @@ description: "wordpressブログをhugoに移行しnetlifyへのデプロイす�
 slug: "wordpress-to-hugo"
 date: 2020-10-28T10:37:05+09:00
 draft: false
-categories: ["netlify", "wordpress", "hugo", "google search console"]
+tags: ["hugo"]
 images: ["/images/hugo-logo.png"]
-tags: ["netlify", "hugo"]
+categories: ["技術"]
 ---
 
 [弊社コーポレートサイト backham.me](https://backham.me) がリニューアルされて[netlify](https://netlify.com)に移行したのにあわせて、同ドメインのサブディレクトリで運用していたバッカムブログもnetlifyに移すことになりました。
@@ -130,7 +130,7 @@ date: {{ .Date }}
 draft: true
 categories: ["", ""]
 image: ""
-tags: ["", ""]
+categories: ["", ""]
 ---
 ```
 

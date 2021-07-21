@@ -4,10 +4,10 @@ author: Miles
 type: post
 date: 2020-10-16T07:18:32+00:00
 url: /2020/10/16/connect_theta_to_smartphone_via_wi-if/
-categories:
+tags:
   - android
   - ios
-tags:
+categories:
   - THETA
 
 ---

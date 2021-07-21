@@ -4,10 +4,11 @@ author: david
 type: post
 date: 2016-11-19T06:20:46+00:00
 url: /2016/11/19/zero-latency-vr-のvrの仕組みについて/
-categories:
-  - 未分類
 tags:
-  - vr
+  - VR
+  - 体験
+categories:
+  - 技術系
 
 ---
 念願のZero Latency VRを体験してきました。平日の朝から一緒にやってくれる友達もいないので1人で予約しました。

@@ -5,6 +5,8 @@ type: post
 date: 2017-02-04T01:42:24+00:00
 url: /2017/02/04/iosandroidで最高にリアルな3d表示を実現できた/
 categories:
+  - 技術系
+tags:
   - unity
   - VR
 

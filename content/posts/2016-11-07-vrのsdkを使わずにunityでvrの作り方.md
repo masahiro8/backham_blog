@@ -5,6 +5,8 @@ type: post
 date: 2016-11-07T07:10:06+00:00
 url: /2016/11/07/vrのsdkを使わずにunityでvrの作り方/
 categories:
+  - 技術系
+tags:
   - unity
 
 ---

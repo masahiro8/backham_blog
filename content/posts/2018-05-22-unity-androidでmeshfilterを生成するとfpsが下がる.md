@@ -5,6 +5,8 @@ type: post
 date: 2018-05-22T06:34:38+00:00
 url: /2018/05/22/unity-androidでmeshfilterを生成するとfpsが下がる/
 categories:
+  - 技術系
+tags:
   - unity
 
 ---

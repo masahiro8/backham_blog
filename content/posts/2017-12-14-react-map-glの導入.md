@@ -5,6 +5,8 @@ type: post
 date: 2017-12-14T01:32:06+00:00
 url: /2017/12/14/react-map-glの導入/
 categories:
+  - 技術系
+tags:
   - react
 
 ---

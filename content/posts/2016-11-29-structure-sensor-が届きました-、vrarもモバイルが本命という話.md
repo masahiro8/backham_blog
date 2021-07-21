@@ -5,6 +5,8 @@ type: post
 date: 2016-11-28T15:13:20+00:00
 url: /2016/11/29/structure-sensor-が届きました-、vrarもモバイルが本命という話/
 categories:
+  - 技術系
+tags:
   - AR
   - unity
   - VR

@@ -5,6 +5,8 @@ type: post
 date: 2017-01-19T09:27:42+00:00
 url: /2017/01/19/unity-listからforeachを使ってremoveする/
 categories:
+  - 技術系
+tags:
   - unity
 
 ---

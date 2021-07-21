@@ -5,9 +5,9 @@ type: post
 description: "not authorized to perform operation が出たらchrome-remote-desktopを止めてからマウントする"
 slug: "chrome-remote-unauthorized-drive-ubuntu"
 draft: false
-categories: ["chrome remote desktop", "ubuntu"]
-images: ["/images/not_authorized.png"]
 tags: ["chrome remote desktop", "ubuntu"]
+images: ["/images/not_authorized.png"]
+categories: ["chrome remote desktop", "ubuntu"]
 ---
 リモートワークが増えてchrome remote desktopの利用頻度も上がってる今日このごろですが、ubuntuにつないでいた外付けメディアが急に操作できなくなったりしませんか？
 

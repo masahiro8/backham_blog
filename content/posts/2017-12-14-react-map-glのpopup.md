@@ -5,7 +5,9 @@ type: post
 date: 2017-12-14T01:49:39+00:00
 url: /2017/12/14/react-map-glのpopup/
 categories:
-  - 未分類
+  - 技術系
+tags:
+  - react
 
 ---
 1.Popupをインポート
