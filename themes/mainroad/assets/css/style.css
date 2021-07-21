@@ -135,10 +135,10 @@ textarea {
 /* Button */
 .btn {
 	padding: 5px 10px;
-	font-weight: 700;
-	color: #fff;
-	white-space: pre-line;
-	background: #2a2a2a;
+    /* font-weight: 700; */
+    /* color: #fff; */
+  white-space: pre-line;
+  background: #eee;
 }
 
 .btn:hover {
