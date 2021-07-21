@@ -5,8 +5,9 @@ type: post
 date: 2018-07-25T03:47:44+00:00
 draft: true
 private: true
-url: /2018/07/25/buildee-webのメモ/categories:
-  - 技術系
+url: /2018/07/25/buildee-webのメモ/
+categories:
+  - 技術
 tags:
   - npm
   - yarn

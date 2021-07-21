@@ -6,10 +6,10 @@ date: 2019-11-07T01:46:15+00:00
 url: /2019/11/07/google-search-console/
 featured_image: /wp-content/uploads/2019/11/Screen-Shot-2019-11-07-at-10.44.04.png
 categories:
-  - 技術系
+  - 技術
 tags:
-  - "'google analytics'"
-  - "'google search console'"
+  - "google analytics"
+  - "google search console"
   - アクセス解析
 
 ---

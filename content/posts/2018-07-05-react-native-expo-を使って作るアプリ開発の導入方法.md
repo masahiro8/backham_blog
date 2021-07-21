@@ -5,7 +5,7 @@ type: post
 date: 2018-07-05T09:39:57+00:00
 url: /2018/07/05/react-native-expo-を使って作るアプリ開発の導入方法/
 categories:
-  - 技術系
+  - 技術
 tags:
   - react native
 

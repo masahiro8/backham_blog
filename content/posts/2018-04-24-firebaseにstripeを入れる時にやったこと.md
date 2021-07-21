@@ -7,7 +7,7 @@ draft: true
 private: true
 url: /2018/04/24/firebaseにstripeを入れる時にやったこと/
 categories:
-  - 技術系
+  - 技術
 tags:
   - unity
   - firebase

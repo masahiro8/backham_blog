@@ -5,7 +5,7 @@ type: post
 date: 2016-12-02T07:34:54+00:00
 url: /2016/12/02/ローポリー・アクションゲーム「ringninja」リリースし/
 categories:
-  - 技術系
+  - 技術
   - PR
 tags:
   - リリース

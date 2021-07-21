@@ -5,7 +5,7 @@ type: post
 date: 2016-11-06T07:00:57+00:00
 url: /2016/11/06/unityで連番レンダリングできる「renderator-pro」の使い方/
 categories:
-  - 技術系
+  - 技術
 tags:
   - unity
 

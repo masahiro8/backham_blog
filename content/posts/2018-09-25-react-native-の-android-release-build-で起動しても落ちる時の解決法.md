@@ -5,7 +5,7 @@ type: post
 date: 2018-09-25T08:42:33+00:00
 url: /2018/09/25/react-native-の-android-release-build-で起動しても落ちる時の解決法/
 categories:
-  - 技術系
+  - 技術
 tags:
   - android
   - react

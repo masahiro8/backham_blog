@@ -5,7 +5,7 @@ type: post
 date: 2018-02-26T10:59:42+00:00
 url: /2018/02/26/windows10で、pythonのanacondaをinstallするとerrorになる。/
 categories:
-  - 技術系
+  - 技術
 tags:
   - python
   - anaconda

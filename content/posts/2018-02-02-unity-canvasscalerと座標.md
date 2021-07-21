@@ -5,7 +5,7 @@ type: post
 date: 2018-02-02T00:44:51+00:00
 url: /2018/02/02/unity-canvasscalerと座標/
 categories:
-  - 技術系
+  - 技術
 tags:
   - unity
 

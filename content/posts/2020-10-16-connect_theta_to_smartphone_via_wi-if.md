@@ -9,7 +9,7 @@ tags:
   - ios
   - THETA
 categories:
-  - 技術系
+  - 技術
 
 ---
 

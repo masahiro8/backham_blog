@@ -4,7 +4,8 @@ author: david
 type: post
 date: 2017-01-09T17:07:54+00:00
 url: /2017/01/10/unity-streamingassetsからファイルを読み出す/
-AinTunes
+categories:
+  - 技術
 tags:
   - unity
   - 備忘録

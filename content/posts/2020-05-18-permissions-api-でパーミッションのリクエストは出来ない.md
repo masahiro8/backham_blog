@@ -5,7 +5,7 @@ type: post
 date: 2020-05-18T08:15:50+00:00
 url: /2020/05/18/permissions-api-でパーミッションのリクエストは出来ない/
 categories:
-  - 技術系
+  - 技術
 tags:
   - "'Permissions API'"
 

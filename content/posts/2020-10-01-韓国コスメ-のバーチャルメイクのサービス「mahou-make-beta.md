@@ -5,7 +5,7 @@ type: post
 date: 2020-10-01T10:06:16+00:00
 url: /2020/10/01/韓国コスメ-のバーチャルメイクのサービス「mahou-make-beta/
 categories:
-  - 技術系
+  - 技術
   - PR
 tags:
   - AR

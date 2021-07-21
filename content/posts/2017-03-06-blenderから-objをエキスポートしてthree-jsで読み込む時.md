@@ -5,7 +5,7 @@ type: post
 date: 2017-03-06T01:51:09+00:00
 url: /2017/03/06/blenderから-objをエキスポートしてthree-jsで読み込む時/
 categories:
-  - 技術系
+  - 技術
 tags:
   - three.js
   - web

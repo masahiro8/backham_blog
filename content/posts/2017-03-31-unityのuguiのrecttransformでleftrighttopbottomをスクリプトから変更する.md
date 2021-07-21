@@ -5,7 +5,7 @@ type: post
 date: 2017-03-31T03:38:06+00:00
 url: /2017/03/31/unityのuguiのrecttransformでleftrighttopbottomをスクリプトから変更する/
 categories:
-  - 技術系
+  - 技術
 tags:
   - unity
 

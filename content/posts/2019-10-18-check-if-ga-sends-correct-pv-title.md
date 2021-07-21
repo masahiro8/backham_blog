@@ -6,9 +6,9 @@ date: 2019-10-18T02:58:32+00:00
 url: /2019/10/18/check-if-ga-sends-correct-pv-title/
 featured_image: /wp-content/uploads/2019/10/Screen-Shot-2019-10-18-at-11.55.29.png
 categories:
-  - 技術系
+  - 技術
 tags:
-  - "'google analytics'"
+  - "google analytics"
   - SEO
 
 ---

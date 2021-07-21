@@ -5,7 +5,7 @@ type: post
 date: 2016-11-05T02:56:31+00:00
 url: /2016/11/05/開発中のゲーム「ringninja」アプリアイコン/
 categories:
-  - 技術系
+  - 技術
 tags:
   - アイコン
   - イラスト

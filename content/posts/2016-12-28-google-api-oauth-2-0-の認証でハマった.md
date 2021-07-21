@@ -5,7 +5,7 @@ type: post
 date: 2016-12-28T08:19:18+00:00
 url: /2016/12/28/google-api-oauth-2-0-の認証でハマった/
 categories:
-  - 技術系
+  - 技術
 tags:
   - Firebase
   - web

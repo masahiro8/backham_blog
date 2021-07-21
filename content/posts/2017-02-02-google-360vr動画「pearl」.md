@@ -5,7 +5,7 @@ type: post
 date: 2017-02-01T22:01:48+00:00
 url: /2017/02/02/google-360vr動画「pearl」/
 categories:
-  - 技術系
+  - 技術
 tags:
   - VR
 

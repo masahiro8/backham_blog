@@ -5,7 +5,7 @@ type: post
 date: 2018-05-01T12:03:08+00:00
 url: /2018/05/01/firebase-hostingに-google-domains-でサブドメインを設定する/
 categories:
-  - 技術系
+  - 技術
 tags:
   - Firebase
   - google domains

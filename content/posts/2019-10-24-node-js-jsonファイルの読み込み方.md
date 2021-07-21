@@ -5,7 +5,7 @@ type: post
 date: 2019-10-23T17:48:53+00:00
 url: /2019/10/24/node-js-jsonファイルの読み込み方/
 categories:
-  - 技術系
+  - 技術
 tags:
   - node
 

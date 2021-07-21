@@ -5,7 +5,7 @@ type: post
 date: 2017-03-26T17:02:45+00:00
 url: /2017/03/27/unity-ipad第４世代iphone5でインストールできない時/
 categories:
-  - 技術系
+  - 技術
 tags:
   - ios
   - unity

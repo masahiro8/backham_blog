@@ -5,7 +5,7 @@ type: post
 date: 2016-12-01T22:12:27+00:00
 url: /2016/12/02/giboでunity用の-gitignoreを作る/
 categories:
-  - 技術系
+  - 技術
 tags:
   - git
   - gibo

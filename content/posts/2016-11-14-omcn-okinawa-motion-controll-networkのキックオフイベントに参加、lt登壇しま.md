@@ -6,7 +6,7 @@ date: 2016-11-13T23:42:41+00:00
 url: /2016/11/14/omcn-okinawa-motion-controll-networkのキックオフイベントに参加、lt登壇しま/
 categories:
   - PR
- tags:
+tags:
   - イベント
 
 ---

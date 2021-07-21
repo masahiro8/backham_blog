@@ -5,7 +5,7 @@ type: post
 date: 2018-05-09T03:04:53+00:00
 url: /2018/05/09/unityのコード編集にvscodeを使う/
 categories:
-  - 技術系
+  - 技術
 tags:
   - unity
 

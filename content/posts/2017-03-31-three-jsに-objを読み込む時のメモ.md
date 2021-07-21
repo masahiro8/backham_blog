@@ -5,7 +5,7 @@ type: post
 date: 2017-03-31T09:55:56+00:00
 url: /2017/03/31/three-jsに-objを読み込む時のメモ/
 categories:
-  - 技術系
+  - 技術
 tags:
   - webgl
   - three.js

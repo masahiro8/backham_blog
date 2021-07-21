@@ -5,7 +5,7 @@ type: post
 date: 2016-12-10T22:37:56+00:00
 url: /2016/12/11/blenderでuv展開/
 categories:
-  - 技術系
+  - 技術
 tags:
   - blender
   - 備忘録

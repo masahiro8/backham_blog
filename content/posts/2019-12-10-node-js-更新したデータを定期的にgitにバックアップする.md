@@ -5,7 +5,7 @@ type: post
 date: 2019-12-10T05:47:32+00:00
 url: /2019/12/10/node-js-更新したデータを定期的にgitにバックアップする/
 categories:
-  - 技術系
+  - 技術
 tags:
   - git
   - node

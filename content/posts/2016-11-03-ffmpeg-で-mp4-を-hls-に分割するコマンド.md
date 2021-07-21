@@ -5,7 +5,7 @@ type: post
 date: 2016-11-03T00:22:04+00:00
 url: /2016/11/03/ffmpeg-で-mp4-を-hls-に分割するコマンド/
 categories:
-  - 技術系
+  - 技術
 tags:
   - hls
   - コマンド

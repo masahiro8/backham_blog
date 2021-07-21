@@ -5,7 +5,7 @@ type: post
 date: 2018-01-23T08:50:11+00:00
 url: /2018/01/23/iees6-assignment-to-read-only-properties-is-not-allowed-in-strict-modeを回避/
 categories:
-  - 技術系
+  - 技術
 tags:
   - ES6
   - javascript
