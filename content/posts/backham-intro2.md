@@ -6,7 +6,7 @@ slug: "backham-intro2"
 date: 2021-08-06T15:30:00+09:00
 draft: false
 tags: ["about"]
-images: ["/images/backham-office.jpg"]
+images: ["/images/okinawa-sky.png"]
 categories: ["会社紹介", "PR"]
 ---
 
