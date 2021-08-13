@@ -8,6 +8,7 @@ draft: false
 tags: ["about"]
 images: ["/images/wp-content/uploads/2020/10/LOGO-MARK-SHADOW-1.png"]
 categories: ["会社紹介", "PR"]
+tags: ["AR", "mahoumake"]
 ---
 
 この記事は[バッカム紹介シリーズ](/categories/会社紹介/)の第三回目です。
