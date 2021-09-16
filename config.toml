@@ -50,7 +50,7 @@ googleAnalytics = "UA-52997145-1" # Enable Google Analytics by entering your tra
 [Params.logo]
   image = "vrmonkey_1024_square-150x150.png" # Logo image. Path relative to "static"
   title = "バッカムブログ" # Logo title, otherwise will use site title
-  subtitle = "3Dスキャン + Unityで最高品質モバイルVR開発してます" # Logo subtitle
+  subtitle = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです" # Logo subtitle
 
 [Params.sidebar]
   home = "right" # Configure layout for home page
