@@ -4,13 +4,13 @@ title: "メイク講座って何するの？「元美容部員が教える、あ
 description: "バーチャルメイクのバッカムによるメイク講座「元美容部員が教える、あなたのお悩み解決メイク術」vol.3"
 slug: "backham-makeup3"
 date: 2021-09-03T11:41:00+09:00
-draft: false
+draft: true
 tags: ["メイク講座"]
 images: ["/images/mahoumake_color.png"]
 categories: ["会社紹介", "PR"]
 ---
 
-最近沖縄で流れている「麦飯石」のCMのきらりちゃんが可愛すぎて目が離せないバッカム株式会社・広報担当の綾部です。
+最近沖縄で流れている「麦飯石」の CM のきらりちゃんが可愛すぎて目が離せないバッカム株式会社・広報担当の綾部です。
 
 今回も前回に続き、番外編のメイク講座のお悩み/ワンポイントアドバイスをお伝えしようと思います。
 
@@ -26,19 +26,17 @@ categories: ["会社紹介", "PR"]
 
 → https://www.youtube.com/watch?v=hT-sk_7QUKg
 
-メイク講座HPはこちら
+メイク講座 HP はこちら
 
 → https://backham.jimdosite.com
 
 次回は、バッカム株式会社の他の事業についてご紹介できればと思います。
 
-
-
 #### MAHOU MAKE
 
 そしてスマホで韓国コスメが試せるバーチャルメイクサービス「MAHOU MAKE」をまだ体験していない方、こちらも是非体験してみてください。
 
-人気の韓国コスメ、JUICY LASTING TINT#22~#25までの新色も試せます！！
+人気の韓国コスメ、JUICY LASTING TINT#22~#25 までの新色も試せます！！
 
 {{< figure link="https://mahoumake.com" src="/images/mahoumake_color.png" alt="MAHOU MAKE" >}}
 
@@ -51,4 +49,3 @@ https://mahoumake.com/
 https://instagram.com/mahou_make
 
 ぜひフォローお願いします。
-

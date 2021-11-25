@@ -4,7 +4,7 @@ title: "会社紹介 vol.1「バッカム株式会社ってどんなところに
 description: "株式会社バッカムを紹介するシリーズ。まずはオフィスについて。"
 slug: "backham-intro1"
 date: 2021-07-28T17:33:05+09:00
-draft: false
+draft: true
 tags: ["about"]
 images: ["/images/backham-office.jpg"]
 categories: ["会社紹介", "PR"]
