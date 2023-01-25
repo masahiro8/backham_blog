@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="google-site-verification" content="D1rMjlc8oMy--d807OjlKe34UzkBP9AERsKCwptvuXE" />
+	<title>VRのSDKを使わずにUnityでVRの作り方 - バッカムブログ</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-NL2B2H5');</script>
+	
+		<meta property="og:title" content="VRのSDKを使わずにUnityでVRの作り方" />
+<meta property="og:description" content="カードボードなどのVRのSDKを入れなくてもUnityでVRを実装する方法を教えてもらったらめちゃくちゃ簡単でした。 ２眼カメラを作る まずは２" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://blog.backham.me/2016/11/07/vr%E3%81%AEsdk%E3%82%92%E4%BD%BF%E3%82%8F%E3%81%9A%E3%81%ABunity%E3%81%A7vr%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9/" /><meta property="og:image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2016-11-07T07:10:06+00:00" />
+<meta property="article:modified_time" content="2016-11-07T07:10:06+00:00" />
+
+
+		<meta itemprop="name" content="VRのSDKを使わずにUnityでVRの作り方">
+<meta itemprop="description" content="カードボードなどのVRのSDKを入れなくてもUnityでVRを実装する方法を教えてもらったらめちゃくちゃ簡単でした。 ２眼カメラを作る まずは２"><meta itemprop="datePublished" content="2016-11-07T07:10:06+00:00" />
+<meta itemprop="dateModified" content="2016-11-07T07:10:06+00:00" />
+<meta itemprop="wordCount" content="948"><meta itemprop="image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/>
+<meta itemprop="keywords" content="unity," />
+		<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/>
+
+<meta name="twitter:title" content="VRのSDKを使わずにUnityでVRの作り方"/>
+<meta name="twitter:description" content="カードボードなどのVRのSDKを入れなくてもUnityでVRを実装する方法を教えてもらったらめちゃくちゃ簡単でした。 ２眼カメラを作る まずは２"/>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+<script type="application/javascript">
+var doNotTrack = false;
+if (!doNotTrack) {
+	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+	ga('create', 'UA-52997145-1', 'auto');
+	
+	ga('send', 'pageview');
+}
+</script>
+<script async src='https://www.google-analytics.com/analytics.js'></script>
+
+</head>
+<body class="body">
+	
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NL2B2H5"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo logo--mixed">
+		<a class="logo__link" href="/" title="バッカムブログ" rel="home">
+			<div class="logo__item logo__imagebox">
+					<img class="logo__img" src="/vrmonkey_1024_square-150x150.png">
+				</div><div class="logo__item logo__text">
+					<div class="logo__title">バッカムブログ</div>
+					<div class="logo__tagline">モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです</div>
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<h1 class="post__title">VRのSDKを使わずにUnityでVRの作り方</h1>
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
+	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg><span class="meta__text">backham</span>
+</div>
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2016-11-07T07:10:06Z">2016-11-07</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/%E6%8A%80%E8%A1%93/" rel="category">技術</a>
+	</span>
+</div></div>
+		</header><div class="content post__content clearfix">
+			<p>カードボードなどのVRのSDKを入れなくてもUnityでVRを実装する方法を教えてもらったらめちゃくちゃ簡単でした。</p>
+<h2 id="２眼カメラを作る">２眼カメラを作る</h2>
+<p>まずは２眼のカメラの作り方から。仕組みは簡単で要は右目と左目のカメラを用意して表示範囲を左右半分づつにするだけです。</p>
+<p>ヒエラルキーに両目のカメラを入れる空のGameObjectを0,0,0に置く。とりあえずVRHeadと名前をつけて、その中にカメラを２つ配置してEyeLeftとEyeRightと名前をつけます。これがそれぞれ右目と左目用のカメラになるわけですね。</p>
+<figure class="alignnone size-full wp-image-84"><img src="/images/wp-content/uploads/2016/10/619711bf825e6ec140bd7fd253fae848.png"
+         alt="%e3%82%b9%e3%82%af%e3%83%aa%e3%83%bc%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88-2016-10-22-21-32-08" width="248" height="219"/>
+</figure>
+
+<p>このままだとまだ画面は１つなので、</p>
+<h2 id="画面を２つに分割する">画面を２つに分割する</h2>
+<p>画面を２つに分割します。表示領域を左右に分割して表示すればよくて、まず左目用のEyeLeftを選択してインスペクターの中のCameraを開く。ここのViewport Rectの設定を変更すると表示領域が変わります。画面をRectとして、X,Yで表示開始座標、W,Hで幅と高さを設定してあげます。</p>
+<p>左目はこんな感じ</p>
+<figure class="alignnone size-full wp-image-86"><img src="/images/wp-content/uploads/2016/10/19bda21eab381d59898c697aa4858377.png"
+         alt="%e3%82%b9%e3%82%af%e3%83%aa%e3%83%bc%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88-2016-10-22-21-35-24" width="362" height="375"/>
+</figure>
+
+<p>右目はこんな感じ</p>
+<figure class="alignnone size-full wp-image-87"><img src="/images/wp-content/uploads/2016/10/2d22be70d47732735e8072b75d2688db.png"
+         alt="%e3%82%b9%e3%82%af%e3%83%aa%e3%83%bc%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88-2016-10-22-21-37-32" width="377" height="331"/>
+</figure>
+
+<p>これで画面が半分に分割されます。</p>
+<figure class="alignnone size-full wp-image-88"><img src="/images/wp-content/uploads/2016/10/7077829aac0de50eef1ec59905045f1a.png"
+         alt="%e3%82%b9%e3%82%af%e3%83%aa%e3%83%bc%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88-2016-10-22-21-38-07" width="575" height="514"/>
+</figure>
+
+<p> </p>
+<h2 id="デバイスの回転を実装">デバイスの回転を実装</h2>
+<p>カメラはできたので、今度はデバイスの回転を拾って画面に回転を反映させる方法。やることは３つです。</p>
+<p>1.デバイスのジャイロを使えるようにする</p>
+<p>2.ジャイロの回転を拾う</p>
+<p>3.VRHeadに回転を反映させる</p>
+<p>これだけです。では先ほどのVRHeadに新しくスクリプトRvVRCameraを作ります。</p>
+<p>`using UnityEngine;
+using System.Collections;</p>
+<p>public class RvVRRotation : MonoBehaviour {</p>
+<pre><code>public GameObject Head;
+
+// Use this for initialization
+void Start () {
+	Input.gyro.enabled = true;
+}
+
+// Update is called once per frame
+void Update () {
+	
+	if (Input.gyro.enabled)
+	{
+        Quaternion direction = Input.gyro.attitude;
+        Head.transform.localRotation = Quaternion.Euler(90, 0, 0) * (new Quaternion(-direction.x,-direction.y, direction.z, direction.w));
+	}
+}
+</code></pre>
+<p>}
+`</p>
+<p>まず、</p>
+<p><code>void Start () { Input.gyro.enabled = true; }</code></p>
+<p>ここでデバイスのジャイロを有効に</p>
+<p><code>Quaternion direction = Input.gyro.attitude;</code></p>
+<p>ここでジャイロの回転を取ってきます</p>
+<p><code>Head.transform.localRotation = Quaternion.Euler(90, 0, 0) * (new Quaternion(-direction.x,-direction.y, direction.z, direction.w));</code></p>
+<p>VRHeadにジャイロの回転を渡して画面に反映させる</p>
+<p>あとはインスペクタのRvVRRotationのHeadにVRHeadを入れてあげればOK</p>
+<figure class="alignnone size-full wp-image-95"><img src="/images/wp-content/uploads/2016/10/8cc8b38b167d380f4e5c52e8e4fe9ef8.png"
+         alt="%e3%82%b9%e3%82%af%e3%83%aa%e3%83%bc%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%83%e3%83%88-2016-10-22-21-55-50" width="367" height="89"/>
+</figure>
+
+<p>これだけでスマホでVRができてしまいます！素晴らしく簡単な方法を教えてもらいました。</p>
+<p>ただ他のVR用のSDKを入れると解決するのかはわからないのですが、Galaxy S6のジャイロがどうもノイズが多くて酔います。。iPhoneやNexus5ではそうでもないので、端末の問題だと思うんですけど、ローパスフィルタは必須ですね。</p>
+
+		</div>
+		<footer class="post__footer">
+			
+<div class="post__tags tags clearfix">
+	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+	<ul class="tags__list">
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/unity/" rel="tag">unity</a>
+		</li>
+	</ul>
+</div>
+		</footer>
+	</article>
+</main>
+
+
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="/2016/11/06/unity%E3%81%A7%E9%80%A3%E7%95%AA%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%A7%E3%81%8D%E3%82%8B%E3%80%8Crenderator-pro%E3%80%8D%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9/" rel="prev">
+			<span class="pager__subtitle">«&thinsp;Previous</span>
+			<p class="pager__title">Unityで連番レンダリングできる「Renderator Pro」の使い方</p>
+		</a>
+	</div>
+	<div class="pager__item pager__item--next">
+		<a class="pager__link" href="/2016/11/08/unity%E3%81%A7%E3%82%AF%E3%83%A9%E3%82%B9%E3%82%92new%E3%81%97%E3%81%A6%E3%82%A4%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%82%B9%E3%82%92%E4%BD%9C%E3%82%8B%E6%96%B9%E6%B3%95/" rel="next">
+			<span class="pager__subtitle">Next&thinsp;»</span>
+			<p class="pager__title">Unityでクラスをnewしてインスタンスを作る方法</p>
+		</a>
+	</div>
+</nav>
+
+
+			</div>
+			
+		</div>
+		<footer class="footer">
+	<div class="container footer__container flex">
+		
+		<div class="footer__copyright">
+			&copy; 2023 Backham Co., Ltd..
+			<span class="footer__copyright-credits">Generated with <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> and <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> theme.</span>
+		</div>
+	</div>
+</footer>
+	</div>
+<script async defer src="/js/menu.js"></script>
+<script src="/js/custom.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async></script>
+</body>
+</html>

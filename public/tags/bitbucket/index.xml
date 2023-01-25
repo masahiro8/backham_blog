@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>bitbucket on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/bitbucket/</link>
+    <description>Recent content in bitbucket on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Wed, 18 Dec 2019 08:13:16 +0000</lastBuildDate><atom:link href="https://blog.backham.me/tags/bitbucket/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>bitbucket Webhooksでvueプロジェクトのデプロイとビルドを自動化</title>
+      <link>https://blog.backham.me/2019/12/18/bitbucket-webhooks%E3%81%A7vue%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%A8%E3%83%93%E3%83%AB%E3%83%89%E3%82%92%E8%87%AA%E5%8B%95/</link>
+      <pubDate>Wed, 18 Dec 2019 08:13:16 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2019/12/18/bitbucket-webhooks%E3%81%A7vue%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%A8%E3%83%93%E3%83%AB%E3%83%89%E3%82%92%E8%87%AA%E5%8B%95/</guid>
+      <description>Webhooksを設定 Bitbucketリポジトリの Settings &amp;amp;gt; Webhooks に遷移 Add webook をクリック titleとリクエスト先URLを入力 Triggers &amp;gt; Repository push にチェックが入って</description>
+    </item>
+    
+  </channel>
+</rss>

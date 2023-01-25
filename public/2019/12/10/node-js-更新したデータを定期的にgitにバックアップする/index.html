@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="google-site-verification" content="D1rMjlc8oMy--d807OjlKe34UzkBP9AERsKCwptvuXE" />
+	<title>Node.js 更新したデータを定期的にGitにバックアップする - バッカムブログ</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-NL2B2H5');</script>
+	
+		<meta property="og:title" content="Node.js 更新したデータを定期的にGitにバックアップする" />
+<meta property="og:description" content="お題 cmsで作られた様々なjsonデータや画像データを毎日バックアップする cmsをNode.jsで実装していたので、サクッとNode.jsだ" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://blog.backham.me/2019/12/10/node-js-%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%9F%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%AE%9A%E6%9C%9F%E7%9A%84%E3%81%ABgit%E3%81%AB%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%81%99%E3%82%8B/" /><meta property="og:image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2019-12-10T05:47:32+00:00" />
+<meta property="article:modified_time" content="2019-12-10T05:47:32+00:00" />
+
+
+		<meta itemprop="name" content="Node.js 更新したデータを定期的にGitにバックアップする">
+<meta itemprop="description" content="お題 cmsで作られた様々なjsonデータや画像データを毎日バックアップする cmsをNode.jsで実装していたので、サクッとNode.jsだ"><meta itemprop="datePublished" content="2019-12-10T05:47:32+00:00" />
+<meta itemprop="dateModified" content="2019-12-10T05:47:32+00:00" />
+<meta itemprop="wordCount" content="761"><meta itemprop="image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/>
+<meta itemprop="keywords" content="git,node,web," />
+		<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/>
+
+<meta name="twitter:title" content="Node.js 更新したデータを定期的にGitにバックアップする"/>
+<meta name="twitter:description" content="お題 cmsで作られた様々なjsonデータや画像データを毎日バックアップする cmsをNode.jsで実装していたので、サクッとNode.jsだ"/>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+<script type="application/javascript">
+var doNotTrack = false;
+if (!doNotTrack) {
+	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+	ga('create', 'UA-52997145-1', 'auto');
+	
+	ga('send', 'pageview');
+}
+</script>
+<script async src='https://www.google-analytics.com/analytics.js'></script>
+
+</head>
+<body class="body">
+	
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NL2B2H5"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo logo--mixed">
+		<a class="logo__link" href="/" title="バッカムブログ" rel="home">
+			<div class="logo__item logo__imagebox">
+					<img class="logo__img" src="/vrmonkey_1024_square-150x150.png">
+				</div><div class="logo__item logo__text">
+					<div class="logo__title">バッカムブログ</div>
+					<div class="logo__tagline">モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです</div>
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<h1 class="post__title">Node.js 更新したデータを定期的にGitにバックアップする</h1>
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
+	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg><span class="meta__text">backham</span>
+</div>
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2019-12-10T05:47:32Z">2019-12-10</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/%E6%8A%80%E8%A1%93/" rel="category">技術</a>
+	</span>
+</div></div>
+		</header><div class="content post__content clearfix">
+			<p>お題</p>
+<h2 id="cmsで作られた様々なjsonデータや画像データを毎日バックアップする">cmsで作られた様々なjsonデータや画像データを毎日バックアップする</h2>
+<p>cmsをNode.jsで実装していたので、サクッとNode.jsだけで簡単に終わらせたい。検討した方法は２つ</p>
+<ol>
+<li>zipしてGoogle driveに保存</li>
+<li>gitにプッシュ</li>
+</ol>
+<h3 id="1zipしてgoogle-driveに保存">1.zipしてGoogle driveに保存</h3>
+<p>node.jsでzipできるarchiverを入れる</p>
+<pre><code>yarn add archiver
+
+
+const archiver = require(&quot;archiver&quot;);
+const fs = require(&quot;fs&quot;);
+
+const date = new Date();
+//日付からファイル名を作成
+const file_name = `${date.getFullYear()}${date.getMonth()}${date.getDate()}.zip`;
+
+//ファイル
+const output = fs.createWriteStream(`./archives/${file_name}.zip`);
+
+//アーカイブ
+const archive = archiver(&quot;zip&quot;, {
+    zlib: { level: 5 } //圧縮レベル
+});
+
+//完了のコールバック
+output.on(&quot;close&quot;, function() {
+  var archive_size = archive.pointer();
+  console.log(
+    `complete! total size : ${archive_size} bytes(${config.upload_path})`
+  );
+});
+
+//実行
+archive.pipe(output);
+archive.directory(&quot;./data&quot;, false);
+archive.glob(`./data/**/*`);
+archive.finalize();
+</code></pre>
+<p>ただこの後Google Driveにファイルを保存する方法を調べててちょっと面倒臭くなったのと、毎回丸ごと保存するのは容量食うし良くないなと、あとあまりサクッと感がないなと思って、この1番は却下。</p>
+<h2 id="2gitにプッシュ">2.gitにプッシュ</h2>
+<p>そもそもソースコードはbitbucketで管理しているので、新しいリポジトリ作ってそこに定期的にプッシュしていけば簡単なことに気づいた。保存されるのは差分だけだし、ロールバックも楽だし。</p>
+<p>simple-gitを入れる</p>
+<pre><code>yarn add simple-git
+</code></pre>
+<p>./dataディレクトリの中に新しいリポジトリを作成。サブツリーでもOKだけど、.gitignoreしているディレクトリに普通に作ってしまったので、そのまま。</p>
+<pre><code>cd ./data
+git init
+git remote add origin xxx.git
+git pull origin master
+</code></pre>
+<p>nodeからgitの操作をできるsimple-gitを入れる</p>
+<pre><code>yarn add simple-git
+</code></pre>
+<p>git_commit_and_push.js</p>
+<pre><code>const simpleGit = require(&quot;simple-git&quot;)(&quot;./data&quot;);
+const git_commit_and_push = ()  =&gt;{
+  const date = new Date();
+  const commit_log = `${date.getFullYear()}${date.getMonth()}${date.getDate()}`;
+  simpleGit
+    .add(&quot;./&quot;)
+    .commit(`${commit_log}`)
+    .push(&quot;origin&quot;, &quot;master&quot;);
+}
+export module = { git_commit_and_push }
+</code></pre>
+<p>これだけ</p>
+<h3 id="node-cronとforeverで定期実行永続化">node-cronとforeverで定期実行&amp;永続化</h3>
+<p>永続化=forever、定期実行=node-cronを入れる</p>
+<pre><code>yarn global add forever
+yarn add node-cron
+</code></pre>
+<p>commit_everyday.js</p>
+<pre><code>const cron = require(&quot;node-cron&quot;);
+const { git_commit_and_push } from &quot;./git_commit_and_push&quot;;
+//毎日4時にコミット
+cron.schedule(&quot;0 0 4 * * *&quot;, () =&gt; {
+  git_commit_and_push();
+});
+</code></pre>
+<p>foreverで永続化</p>
+<pre><code>forever start commit_everyday.js</code></pre>
+
+		</div>
+		<footer class="post__footer">
+			
+<div class="post__tags tags clearfix">
+	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+	<ul class="tags__list">
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/git/" rel="tag">git</a>
+		</li>
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/node/" rel="tag">node</a>
+		</li>
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/web/" rel="tag">web</a>
+		</li>
+	</ul>
+</div>
+		</footer>
+	</article>
+</main>
+
+
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="/2019/11/07/google-search-console/" rel="prev">
+			<span class="pager__subtitle">«&thinsp;Previous</span>
+			<p class="pager__title">googleサーチコンソールってなに？</p>
+		</a>
+	</div>
+	<div class="pager__item pager__item--next">
+		<a class="pager__link" href="/2019/12/18/bitbucket-webhooks%E3%81%A7vue%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%A8%E3%83%93%E3%83%AB%E3%83%89%E3%82%92%E8%87%AA%E5%8B%95/" rel="next">
+			<span class="pager__subtitle">Next&thinsp;»</span>
+			<p class="pager__title">bitbucket Webhooksでvueプロジェクトのデプロイとビルドを自動化</p>
+		</a>
+	</div>
+</nav>
+
+
+			</div>
+			
+		</div>
+		<footer class="footer">
+	<div class="container footer__container flex">
+		
+		<div class="footer__copyright">
+			&copy; 2023 Backham Co., Ltd..
+			<span class="footer__copyright-credits">Generated with <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> and <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> theme.</span>
+		</div>
+	</div>
+</footer>
+	</div>
+<script async defer src="/js/menu.js"></script>
+<script src="/js/custom.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async></script>
+</body>
+</html>

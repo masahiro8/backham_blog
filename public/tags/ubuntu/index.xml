@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ubuntu on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/ubuntu/</link>
+    <description>Recent content in ubuntu on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Tue, 01 Dec 2020 12:25:33 +0900</lastBuildDate><atom:link href="https://blog.backham.me/tags/ubuntu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ubuntuで外付けドライブが操作できなくなったらchrome remote desktopが怪しい</title>
+      <link>https://blog.backham.me/2020/12/01/chrome-remote-unauthorized-drive-ubuntu/</link>
+      <pubDate>Tue, 01 Dec 2020 12:25:33 +0900</pubDate>
+      
+      <guid>https://blog.backham.me/2020/12/01/chrome-remote-unauthorized-drive-ubuntu/</guid>
+      <description>リモートワークが増えてchrome remote desktopの利用頻度も上がってる今日このごろですが、ubuntuにつないでいた外付けメディアが急に操</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>THETA on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/theta/</link>
+    <description>Recent content in THETA on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Fri, 16 Oct 2020 07:18:32 +0000</lastBuildDate><atom:link href="https://blog.backham.me/tags/theta/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>THETAとスマホでWi-Fi接続できない場合の対処法</title>
+      <link>https://blog.backham.me/2020/10/16/connect_theta_to_smartphone_via_wi-if/</link>
+      <pubDate>Fri, 16 Oct 2020 07:18:32 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2020/10/16/connect_theta_to_smartphone_via_wi-if/</guid>
+      <description>RICOH THETA Vで360度画像の撮影を試みるも、THETAとスマホでWi-Fi接続が上手く接続できず、困りました。。 先に結論を書いておくと、THETA</description>
+    </item>
+    
+  </channel>
+</rss>

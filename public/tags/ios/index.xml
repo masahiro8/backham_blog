@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ios on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/ios/</link>
+    <description>Recent content in ios on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Fri, 16 Oct 2020 07:18:32 +0000</lastBuildDate><atom:link href="https://blog.backham.me/tags/ios/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>THETAとスマホでWi-Fi接続できない場合の対処法</title>
+      <link>https://blog.backham.me/2020/10/16/connect_theta_to_smartphone_via_wi-if/</link>
+      <pubDate>Fri, 16 Oct 2020 07:18:32 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2020/10/16/connect_theta_to_smartphone_via_wi-if/</guid>
+      <description>RICOH THETA Vで360度画像の撮影を試みるも、THETAとスマホでWi-Fi接続が上手く接続できず、困りました。。 先に結論を書いておくと、THETA</description>
+    </item>
+    
+    <item>
+      <title>Unity iPad第４世代,iPhone5でインストールできない時</title>
+      <link>https://blog.backham.me/2017/03/27/unity-ipad%E7%AC%AC%EF%BC%94%E4%B8%96%E4%BB%A3iphone5%E3%81%A7%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E6%99%82/</link>
+      <pubDate>Sun, 26 Mar 2017 17:02:45 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/03/27/unity-ipad%E7%AC%AC%EF%BC%94%E4%B8%96%E4%BB%A3iphone5%E3%81%A7%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E6%99%82/</guid>
+      <description>iPad第４世代,iPhone5以前はアーキテクチャが32ビットなので、iOSの設定ARM64固定になっているとテストフライトとかxcode</description>
+    </item>
+    
+    <item>
+      <title>ナビゲーションバー用のアイコン画像に@2x,@3xを追加してリサイズするスクリプト</title>
+      <link>https://blog.backham.me/2017/03/05/%E3%83%8A%E3%83%93%E3%82%B2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%90%E3%83%BC%E7%94%A8%E3%81%AE%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3%E7%94%BB%E5%83%8F%E3%81%AB2x3x%E3%82%92%E8%BF%BD%E5%8A%A0/</link>
+      <pubDate>Sun, 05 Mar 2017 05:28:49 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/03/05/%E3%83%8A%E3%83%93%E3%82%B2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%90%E3%83%BC%E7%94%A8%E3%81%AE%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3%E7%94%BB%E5%83%8F%E3%81%AB2x3x%E3%82%92%E8%BF%BD%E5%8A%A0/</guid>
+      <description>iOSのナビゲーションバーのアイコンアプリをピクセルレシオ2や3に対応した画像をリサイズして作るシェルスクリプト。解像度決め打ちで使い勝手悪</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>xcode on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/xcode/</link>
+    <description>Recent content in xcode on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Sat, 03 Mar 2018 08:22:12 +0000</lastBuildDate><atom:link href="https://blog.backham.me/tags/xcode/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[xcode] フレームワークの実機ビルドエラーとitunes connectのリジェクトを回避したときのメモ</title>
+      <link>https://blog.backham.me/2018/03/03/xcode-%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AE%E5%AE%9F%E6%A9%9F%E3%83%93%E3%83%AB%E3%83%89%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%A8itunes-connect%E3%81%AE%E3%83%AA/</link>
+      <pubDate>Sat, 03 Mar 2018 08:22:12 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2018/03/03/xcode-%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AE%E5%AE%9F%E6%A9%9F%E3%83%93%E3%83%AB%E3%83%89%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%A8itunes-connect%E3%81%AE%E3%83%AA/</guid>
+      <description>carthageで入れたいくつかのライブラリで、実機ビルドでエラーがでたり、エラーを回避してもiTunes Connectでリジェクトされたり</description>
+    </item>
+    
+    <item>
+      <title>XcodeでLipo error の解決方法</title>
+      <link>https://blog.backham.me/2018/01/19/xcode%E3%81%A7lipo-error-%E3%81%AE%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95/</link>
+      <pubDate>Thu, 18 Jan 2018 20:33:36 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2018/01/19/xcode%E3%81%A7lipo-error-%E3%81%AE%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95/</guid>
+      <description>Build Settings &amp;gt; Build Active Architecture Only &amp;gt; Yes https://stackoverflow.com/questions/32949399/error-while-building-for-ios-from-unity-in-xcode-7</description>
+    </item>
+    
+    <item>
+      <title>UnityでiOSのビルドをしてxcodeでアーカイブするときによくでるエラー</title>
+      <link>https://blog.backham.me/2018/01/15/unity%E3%81%A7ios%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E3%82%92%E3%81%97%E3%81%A6xcode%E3%81%A7%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AB%E3%82%88/</link>
+      <pubDate>Mon, 15 Jan 2018 04:52:01 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2018/01/15/unity%E3%81%A7ios%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E3%82%92%E3%81%97%E3%81%A6xcode%E3%81%A7%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AB%E3%82%88/</guid>
+      <description>その１ .......MapFileParser.sh: Permission denied まんまパーミッションを変更する chmod +x MapFileParser.sh&amp;lt;/span&amp;gt; その2 clang: error: no such file or directory: &#39;......../Classes/Prefix.pch&#39; clang: error: no input files どこか別のxcodeプロジェクトから同じファイルをコピペして</description>
+    </item>
+    
+    <item>
+      <title>Apple LLVM 8.0 clang: error: no such file or directory:xxx/Prefix.pch がxcodeで出た時</title>
+      <link>https://blog.backham.me/2017/03/16/apple-llvm-8-0-clang-error-no-such-file-or-directoryxxxprefix-pch-%E3%81%8Cxcode%E3%81%A7%E5%87%BA%E3%81%9F%E6%99%82/</link>
+      <pubDate>Thu, 16 Mar 2017 10:35:30 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/03/16/apple-llvm-8-0-clang-error-no-such-file-or-directoryxxxprefix-pch-%E3%81%8Cxcode%E3%81%A7%E5%87%BA%E3%81%9F%E6%99%82/</guid>
+      <description>Apple LLVM 8.0 clang: error: no such file or directory:xxx/Prefix.pch Unityでビルドするとたまに出る。Build settingのPrefix Headerを見るとClasses/Prefi</description>
+    </item>
+    
+  </channel>
+</rss>

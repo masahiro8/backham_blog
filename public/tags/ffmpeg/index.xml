@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ffmpeg on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/ffmpeg/</link>
+    <description>Recent content in ffmpeg on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Tue, 30 Jan 2018 03:18:15 +0000</lastBuildDate><atom:link href="https://blog.backham.me/tags/ffmpeg/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[ffmpeg] 連番ファイルから動画作成</title>
+      <link>https://blog.backham.me/2018/01/30/ffmpeg-%E9%80%A3%E7%95%AA%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E5%8B%95%E7%94%BB%E4%BD%9C%E6%88%90/</link>
+      <pubDate>Tue, 30 Jan 2018 03:18:15 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2018/01/30/ffmpeg-%E9%80%A3%E7%95%AA%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E5%8B%95%E7%94%BB%E4%BD%9C%E6%88%90/</guid>
+      <description>ffmpeg -r 25 -i %04d.png -vcodec libx264 -pix_fmt yuv420p -r 25 movie.mp4 秒間25フレーム、名前形式が 0001.png の連番ファイルを動画に変換</description>
+    </item>
+    
+    <item>
+      <title>ffmpegで動画から静止画を切り出す　その２</title>
+      <link>https://blog.backham.me/2017/05/08/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E3%81%8B%E3%82%89%E9%9D%99%E6%AD%A2%E7%94%BB%E3%82%92%E5%88%87%E3%82%8A%E5%87%BA%E3%81%99%E3%80%80%E3%81%9D%E3%81%AE%EF%BC%92/</link>
+      <pubDate>Mon, 08 May 2017 10:12:26 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/05/08/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E3%81%8B%E3%82%89%E9%9D%99%E6%AD%A2%E7%94%BB%E3%82%92%E5%88%87%E3%82%8A%E5%87%BA%E3%81%99%E3%80%80%E3%81%9D%E3%81%AE%EF%BC%92/</guid>
+      <description>ffmpeg -i input.mp4 -filter:v fps=fps=1:round=down img%04d.jpg 動画から秒間１コマで切り出す。</description>
+    </item>
+    
+    <item>
+      <title>ffmpeg で動画を連結する</title>
+      <link>https://blog.backham.me/2017/03/07/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E9%80%A3%E7%B5%90%E3%81%99%E3%82%8B/</link>
+      <pubDate>Tue, 07 Mar 2017 05:16:39 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/03/07/ffmpeg-%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E9%80%A3%E7%B5%90%E3%81%99%E3%82%8B/</guid>
+      <description>単純に複数の動画をくっつける ffmpeg -i m1.mp4 -i m2.mp4 -i m3.mp4 -i m4.mp4 -strict -2 -filter_complex &#39;concat=n=4:v=1&#39; concat.mp4</description>
+    </item>
+    
+    <item>
+      <title>ffmpegで動画をクロップ</title>
+      <link>https://blog.backham.me/2017/03/06/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AF%E3%83%AD%E3%83%83%E3%83%97/</link>
+      <pubDate>Mon, 06 Mar 2017 13:34:44 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/03/06/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E3%82%92%E3%82%AF%E3%83%AD%E3%83%83%E3%83%97/</guid>
+      <description>シネマグラフを作るには動画の一部をクロップした動画から画像を抽出するのが早い ffmpeg -i movie.mp4 -vf crop=320:240:100:100 movie2.mp4 cropに、 幅:高さ:開始点x:開始点y を指定</description>
+    </item>
+    
+    <item>
+      <title>ffmpegで動画から静止画を切り出す</title>
+      <link>https://blog.backham.me/2017/02/20/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E3%81%8B%E3%82%89%E9%9D%99%E6%AD%A2%E7%94%BB%E3%82%92%E5%88%87%E3%82%8A%E5%87%BA%E3%81%99/</link>
+      <pubDate>Mon, 20 Feb 2017 09:02:11 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/02/20/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E3%81%8B%E3%82%89%E9%9D%99%E6%AD%A2%E7%94%BB%E3%82%92%E5%88%87%E3%82%8A%E5%87%BA%E3%81%99/</guid>
+      <description>ffmpeg -ss 10 -t 5 -r 1 -i movie.mp4 image%d.jpg -ss :開始秒数 -t :開始秒数からの切り出す秒数 -r : １秒に切り出す枚数</description>
+    </item>
+    
+    <item>
+      <title>ffmpegで動画から音だけを削除する</title>
+      <link>https://blog.backham.me/2017/02/15/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E3%81%8B%E3%82%89%E9%9F%B3%E3%81%A0%E3%81%91%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B/</link>
+      <pubDate>Wed, 15 Feb 2017 01:56:05 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/02/15/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E3%81%8B%E3%82%89%E9%9F%B3%E3%81%A0%E3%81%91%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B/</guid>
+      <description>.hlsを作る時に音は入っていないのに音のコーデックでつまづく場合があるので、あらかじめ音のデータを削除しておく場合のコマンド ffmpeg -i movie.mp4 -vcodec copy -map 0:0</description>
+    </item>
+    
+    <item>
+      <title>ffmpegで動画解像度変更</title>
+      <link>https://blog.backham.me/2016/12/31/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E8%A7%A3%E5%83%8F%E5%BA%A6%E5%A4%89%E6%9B%B4/</link>
+      <pubDate>Sat, 31 Dec 2016 11:45:12 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2016/12/31/ffmpeg%E3%81%A7%E5%8B%95%E7%94%BB%E8%A7%A3%E5%83%8F%E5%BA%A6%E5%A4%89%E6%9B%B4/</guid>
+      <description>むちゃくちゃ簡単 ffmpeg -i movie.mp4 -s 1136x640 movie.mp4</description>
+    </item>
+    
+    <item>
+      <title>ffmpeg コマンド備忘録</title>
+      <link>https://blog.backham.me/2016/11/24/ffmpeg-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E5%82%99%E5%BF%98%E9%8C%B2/</link>
+      <pubDate>Thu, 24 Nov 2016 00:51:25 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2016/11/24/ffmpeg-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E5%82%99%E5%BF%98%E9%8C%B2/</guid>
+      <description>連番から動画を作る ffmpeg -r 24 -i pic0001%05d.png -vcodec libx264 -pix_fmt yuv420p -r 60 pic.mp4 画像１枚から動画を作る ffmpeg -r 1 -i pic0001.png -vcodec libx264 -pix_fmt yuv420p -vf scale=300:-1 -r 30 pic.mp4 ffmpeg -r 1 -ipic0001.png -vcodec libx264 -pix_fmt yuv420p -vf scale=1280:-16 -r 30 pic.mp4 base.mp4とov</description>
+    </item>
+    
+  </channel>
+</rss>

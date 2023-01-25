@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="google-site-verification" content="D1rMjlc8oMy--d807OjlKe34UzkBP9AERsKCwptvuXE" />
+	<title>[Unity] ツルツルのマテリアルに映り込む景色を設定する - バッカムブログ</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-NL2B2H5');</script>
+	
+		<meta property="og:title" content="[Unity] ツルツルのマテリアルに映り込む景色を設定する" />
+<meta property="og:description" content="Unityはじめました。saekiです。
+手順を忘れないように記録を残しておこうと思います。
+最近ツルツルなマテリアルを見ていて、周りの景色も映り込むようにしてツルツルテカテカ感を増したいなと思いました。
+公式マニュアルのこの辺も確認しましたが、細かいことを読むのがあまり得意ではないので「うっ…」となったところです。
+Cubemap – Unity マニュアル
+とりあえず操作しながら考えることにしました。
+大まかな手順
+画像の設定
+
+キューブマップ用のテクスチャ画像を用意する
+テクスチャからキューブマップを作成する
+
+マテリアルの設定
+
+マテリアルを新規作成
+マテリアルのShaderをSkybox/Cubemapに変更する
+マテリアルのテクスチャ画像にキューブマップを設定
+
+Skyboxの設定
+
+Skyboxのマテリアルを設定
+Environment Reflectionsのマテリアルを設定
+" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://blog.backham.me/2020/02/27/unity-%E3%83%84%E3%83%AB%E3%83%84%E3%83%AB%E3%81%AE%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AB%E6%98%A0%E3%82%8A%E8%BE%BC%E3%82%80%E6%99%AF%E8%89%B2%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99/" /><meta property="og:image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2020-02-27T12:30:37+00:00" />
+<meta property="article:modified_time" content="2020-02-27T12:30:37+00:00" />
+
+
+		<meta itemprop="name" content="[Unity] ツルツルのマテリアルに映り込む景色を設定する">
+<meta itemprop="description" content="Unityはじめました。saekiです。
+手順を忘れないように記録を残しておこうと思います。
+最近ツルツルなマテリアルを見ていて、周りの景色も映り込むようにしてツルツルテカテカ感を増したいなと思いました。
+公式マニュアルのこの辺も確認しましたが、細かいことを読むのがあまり得意ではないので「うっ…」となったところです。
+Cubemap – Unity マニュアル
+とりあえず操作しながら考えることにしました。
+大まかな手順
+画像の設定
+
+キューブマップ用のテクスチャ画像を用意する
+テクスチャからキューブマップを作成する
+
+マテリアルの設定
+
+マテリアルを新規作成
+マテリアルのShaderをSkybox/Cubemapに変更する
+マテリアルのテクスチャ画像にキューブマップを設定
+
+Skyboxの設定
+
+Skyboxのマテリアルを設定
+Environment Reflectionsのマテリアルを設定
+"><meta itemprop="datePublished" content="2020-02-27T12:30:37+00:00" />
+<meta itemprop="dateModified" content="2020-02-27T12:30:37+00:00" />
+<meta itemprop="wordCount" content="1080"><meta itemprop="image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/>
+<meta itemprop="keywords" content="unity," />
+		<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://blog.backham.me/vrmonkey_1024_square-150x150.png"/>
+
+<meta name="twitter:title" content="[Unity] ツルツルのマテリアルに映り込む景色を設定する"/>
+<meta name="twitter:description" content="Unityはじめました。saekiです。
+手順を忘れないように記録を残しておこうと思います。
+最近ツルツルなマテリアルを見ていて、周りの景色も映り込むようにしてツルツルテカテカ感を増したいなと思いました。
+公式マニュアルのこの辺も確認しましたが、細かいことを読むのがあまり得意ではないので「うっ…」となったところです。
+Cubemap – Unity マニュアル
+とりあえず操作しながら考えることにしました。
+大まかな手順
+画像の設定
+
+キューブマップ用のテクスチャ画像を用意する
+テクスチャからキューブマップを作成する
+
+マテリアルの設定
+
+マテリアルを新規作成
+マテリアルのShaderをSkybox/Cubemapに変更する
+マテリアルのテクスチャ画像にキューブマップを設定
+
+Skyboxの設定
+
+Skyboxのマテリアルを設定
+Environment Reflectionsのマテリアルを設定
+"/>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+<script type="application/javascript">
+var doNotTrack = false;
+if (!doNotTrack) {
+	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+	ga('create', 'UA-52997145-1', 'auto');
+	
+	ga('send', 'pageview');
+}
+</script>
+<script async src='https://www.google-analytics.com/analytics.js'></script>
+
+</head>
+<body class="body">
+	
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NL2B2H5"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo logo--mixed">
+		<a class="logo__link" href="/" title="バッカムブログ" rel="home">
+			<div class="logo__item logo__imagebox">
+					<img class="logo__img" src="/vrmonkey_1024_square-150x150.png">
+				</div><div class="logo__item logo__text">
+					<div class="logo__title">バッカムブログ</div>
+					<div class="logo__tagline">モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです</div>
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<h1 class="post__title">[Unity] ツルツルのマテリアルに映り込む景色を設定する</h1>
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
+	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg><span class="meta__text">backham</span>
+</div>
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2020-02-27T12:30:37Z">2020-02-27</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/%E6%8A%80%E8%A1%93/" rel="category">技術</a>
+	</span>
+</div></div>
+		</header><div class="content post__content clearfix">
+			<p>Unityはじめました。saekiです。</p>
+<p>手順を忘れないように記録を残しておこうと思います。</p>
+<p>最近ツルツルなマテリアルを見ていて、周りの景色も映り込むようにしてツルツルテカテカ感を増したいなと思いました。</p>
+<p>公式マニュアルのこの辺も確認しましたが、細かいことを読むのがあまり得意ではないので「うっ…」となったところです。</p>
+<p><a href="https://docs.unity3d.com/ja/2019.3/Manual/class-Cubemap.html">Cubemap – Unity マニュアル</a></p>
+<p>とりあえず操作しながら考えることにしました。</p>
+<h2 id="大まかな手順">大まかな手順</h2>
+<h3 id="画像の設定2"><a href="#setting01">画像の設定</a></h3>
+<ol>
+<li>キューブマップ用のテクスチャ画像を用意する</li>
+<li>テクスチャからキューブマップを作成する</li>
+</ol>
+<h3 id="マテリアルの設定3"><a href="#setting02">マテリアルの設定</a></h3>
+<ol>
+<li>マテリアルを新規作成</li>
+<li>マテリアルのShaderをSkybox/Cubemapに変更する</li>
+<li>マテリアルのテクスチャ画像にキューブマップを設定</li>
+</ol>
+<h3 id="skyboxの設定4"><a href="#setting03">Skyboxの設定</a></h3>
+<ol>
+<li>Skyboxのマテリアルを設定</li>
+<li>Environment Reflectionsのマテリアルを設定</li>
+</ol>
+<h2 id="setting01">画像の設定</h2>
+<h3 id="1-キューブマップ用のテクスチャ画像を用意する">1. キューブマップ用のテクスチャ画像を用意する</h3>
+<p>Asset Storeからも探せますが、Googleで「Cubemap」と検索すると結構いっぱい出てきます。まずは無料の素材を使って試してみると良さそうです。</p>
+<p>今回はこちらの画像をテクスチャとして入れてみます。</p>
+<figure class="alignnone size-medium wp-image-772"><img src="/images/wp-content/uploads/2020/02/mono01-1024x512.jpg" width="1024" height="512"/>
+</figure>
+
+<p>映り込むときに明暗がはっきり出て分かりやすそうな白黒。</p>
+<h3 id="2テクスチャからキューブマップを作成する">2. テクスチャからキューブマップを作成する</h3>
+<figure class="alignnone size-full wp-image-774"><img src="/images/wp-content/uploads/2020/02/334ba36f1a503f6ea3aca5bd0909d74b.png" width="393" height="183"/>
+</figure>
+
+<p>Texture Typeを「Default」、Texture Shapeを「Cube」にしました。</p>
+<p>Mapping は Auto にしています。</p>
+<p>Mappingを変更すると映り込み方が変わります。</p>
+<p> </p>
+<h2 id="setting02">マテリアルの設定</h2>
+<h3 id="1-マテリアルを新規作成">1. マテリアルを新規作成</h3>
+<p>projectビューでマテリアルを新規作成します。</p>
+<figure class="alignnone size-full wp-image-775"><img src="/images/wp-content/uploads/2020/02/474f50b36f7344135fb873076aa2485c.png" width="243" height="406"/>
+</figure>
+
+<p> </p>
+<h3 id="2-マテリアルのshaderをskyboxcubemapに変更する">2. マテリアルのShaderをSkybox/Cubemapに変更する</h3>
+<figure class="alignnone size-full wp-image-776"><img src="/images/wp-content/uploads/2020/02/5767a528bbc4275313c8d3be2021c803.png" width="481" height="350"/>
+</figure>
+
+<p> </p>
+<h3 id="3-マテリアルのテクスチャ画像にキューブマップを設定">3. マテリアルのテクスチャ画像にキューブマップを設定</h3>
+<p>先ほど用意したキューブマップを選択します。</p>
+<figure class="alignnone size-full wp-image-781"><img src="/images/wp-content/uploads/2020/02/d6a9ce4268eb37bce46d21ce9a88783e-2.png" width="808" height="634"/>
+</figure>
+
+<p> </p>
+<p> </p>
+<h2 id="setting03">Skyboxの設定</h2>
+<p>デフォルトのSkyboxだと景色はこんな感じですよね。</p>
+<p>これを変更していきます。</p>
+<figure class="alignnone size-full wp-image-770"><img src="/images/wp-content/uploads/2020/02/4ab0fcf99e2823360d51115931f5871f.png" width="913" height="643"/>
+</figure>
+
+<p> </p>
+<h3 id="1-skyboxのマテリアルを設定">1. Skyboxのマテリアルを設定</h3>
+<p>メニューバーから「Window &gt; Rendering &gt; Lighting Settings」でLightingウィンドウを開きます。</p>
+<figure class="alignnone size-full wp-image-782"><img src="/images/wp-content/uploads/2020/02/f930a008cee953c00e760a0deeba17c1.png" width="820" height="424"/>
+</figure>
+
+<p> </p>
+<p>Skyboxのマテリアルを設定します。</p>
+<figure class="alignnone size-full wp-image-783"><img src="/images/wp-content/uploads/2020/02/6cba63aa5853706702f0785ba18a588a.png" width="396" height="316"/>
+</figure>
+
+<p>先ほど作ったマテリアルを適用すると…</p>
+<figure class="alignnone size-full wp-image-784"><img src="/images/wp-content/uploads/2020/02/33963c353e8a964540dd9c70b6b68cfc.png" width="995" height="646"/>
+</figure>
+
+<p>お。周りの景色は変わったけど、球体にはまだ何も映り込んでいないですね。</p>
+<p> </p>
+<h3 id="2environment-reflectionsのマテリアルを設定">2. Environment Reflectionsのマテリアルを設定</h3>
+<p>Environment Reflections の Source を Custom、Cubemap を Skybox のマテリアルと同じテクスチャ画像にします。</p>
+<figure class="alignnone size-full wp-image-785"><img src="/images/wp-content/uploads/2020/02/db736f4a49792816978defcae5a07685.png" width="395" height="316"/>
+</figure>
+
+<p> </p>
+<p>できましたー！映ってるー！</p>
+<figure class="alignnone size-full wp-image-786"><img src="/images/wp-content/uploads/2020/02/1448e491ce1db5015b3dca23cff1d95b.png" width="594" height="599"/>
+</figure>
+
+<p> </p>
+<p> </p>
+<h2 id="おまけ">おまけ</h2>
+<p>Skyboxのテクスチャを変更したのにEnvironment ReflectionsのCubemapを変更するのを忘れると、周りの景色と映り込む景色が違う不思議な世界になります。</p>
+<figure class="alignnone size-full wp-image-787"><img src="/images/wp-content/uploads/2020/02/67371b2c8140bb6ff53ea10a56609319.png" width="593" height="599"/>
+</figure>
+		</div>
+		<footer class="post__footer">
+			
+<div class="post__tags tags clearfix">
+	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+	<ul class="tags__list">
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/unity/" rel="tag">unity</a>
+		</li>
+	</ul>
+</div>
+		</footer>
+	</article>
+</main>
+
+
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="/2019/12/26/vue-%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6watch%E3%81%99%E3%82%8B/" rel="prev">
+			<span class="pager__subtitle">«&thinsp;Previous</span>
+			<p class="pager__title">vue でまとめてwatchする</p>
+		</a>
+	</div>
+	<div class="pager__item pager__item--next">
+		<a class="pager__link" href="/2020/02/29/docker%E3%81%A7mysql%E3%81%AB%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2/" rel="next">
+			<span class="pager__subtitle">Next&thinsp;»</span>
+			<p class="pager__title">dockerでmysqlにリストア</p>
+		</a>
+	</div>
+</nav>
+
+
+			</div>
+			
+		</div>
+		<footer class="footer">
+	<div class="container footer__container flex">
+		
+		<div class="footer__copyright">
+			&copy; 2023 Backham Co., Ltd..
+			<span class="footer__copyright-credits">Generated with <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> and <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> theme.</span>
+		</div>
+	</div>
+</footer>
+	</div>
+<script async defer src="/js/menu.js"></script>
+<script src="/js/custom.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async></script>
+</body>
+</html>

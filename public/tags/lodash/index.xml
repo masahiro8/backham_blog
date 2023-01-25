@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>lodash on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/lodash/</link>
+    <description>Recent content in lodash on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Tue, 12 Sep 2017 09:41:23 +0000</lastBuildDate><atom:link href="https://blog.backham.me/tags/lodash/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>underscoreとlodashメモ</title>
+      <link>https://blog.backham.me/2017/09/12/underscore%E3%81%A8lodash%E3%83%A1%E3%83%A2/</link>
+      <pubDate>Tue, 12 Sep 2017 09:41:23 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2017/09/12/underscore%E3%81%A8lodash%E3%83%A1%E3%83%A2/</guid>
+      <description>_.findはどちらにもあるけど、 _.findWhereと_.whereはunderscoreにしかない _.filterか_.findで_.</description>
+    </item>
+    
+  </channel>
+</rss>

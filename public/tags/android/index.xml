@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>android on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/android/</link>
+    <description>Recent content in android on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Fri, 16 Oct 2020 07:18:32 +0000</lastBuildDate><atom:link href="https://blog.backham.me/tags/android/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>THETAとスマホでWi-Fi接続できない場合の対処法</title>
+      <link>https://blog.backham.me/2020/10/16/connect_theta_to_smartphone_via_wi-if/</link>
+      <pubDate>Fri, 16 Oct 2020 07:18:32 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2020/10/16/connect_theta_to_smartphone_via_wi-if/</guid>
+      <description>RICOH THETA Vで360度画像の撮影を試みるも、THETAとスマホでWi-Fi接続が上手く接続できず、困りました。。 先に結論を書いておくと、THETA</description>
+    </item>
+    
+    <item>
+      <title>React native の Android release build で起動しても落ちる時の解決法</title>
+      <link>https://blog.backham.me/2018/09/25/react-native-%E3%81%AE-android-release-build-%E3%81%A7%E8%B5%B7%E5%8B%95%E3%81%97%E3%81%A6%E3%82%82%E8%90%BD%E3%81%A1%E3%82%8B%E6%99%82%E3%81%AE%E8%A7%A3%E6%B1%BA%E6%B3%95/</link>
+      <pubDate>Tue, 25 Sep 2018 08:42:33 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2018/09/25/react-native-%E3%81%AE-android-release-build-%E3%81%A7%E8%B5%B7%E5%8B%95%E3%81%97%E3%81%A6%E3%82%82%E8%90%BD%E3%81%A1%E3%82%8B%E6%99%82%E3%81%AE%E8%A7%A3%E6%B1%BA%E6%B3%95/</guid>
+      <description>React nativeをandroid向けにRelease buildして署名済みapkを生成する方法は基本的に公式ドキュメントに書いてあるようにすれ</description>
+    </item>
+    
+  </channel>
+</rss>

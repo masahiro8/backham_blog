@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="google-site-verification" content="D1rMjlc8oMy--d807OjlKe34UzkBP9AERsKCwptvuXE" />
+	<title>バッカムブログをWordpressからHugoへ移行しました - バッカムブログ</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="wordpressブログをhugoに移行しnetlifyへのデプロイするまでにやったことリスト">
+	
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-NL2B2H5');</script>
+	
+		<meta property="og:title" content="バッカムブログをWordpressからHugoへ移行しました" />
+<meta property="og:description" content="wordpressブログをhugoに移行しnetlifyへのデプロイするまでにやったことリスト" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://blog.backham.me/2020/10/28/wordpress-to-hugo/" /><meta property="og:image" content="https://blog.backham.me/images/hugo-logo.png" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2020-10-28T10:37:05+09:00" />
+<meta property="article:modified_time" content="2020-10-28T10:37:05+09:00" />
+
+
+		<meta itemprop="name" content="バッカムブログをWordpressからHugoへ移行しました">
+<meta itemprop="description" content="wordpressブログをhugoに移行しnetlifyへのデプロイするまでにやったことリスト"><meta itemprop="datePublished" content="2020-10-28T10:37:05+09:00" />
+<meta itemprop="dateModified" content="2020-10-28T10:37:05+09:00" />
+<meta itemprop="wordCount" content="2004"><meta itemprop="image" content="https://blog.backham.me/images/hugo-logo.png">
+<meta itemprop="keywords" content="hugo," />
+		<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://blog.backham.me/images/hugo-logo.png"/>
+
+<meta name="twitter:title" content="バッカムブログをWordpressからHugoへ移行しました"/>
+<meta name="twitter:description" content="wordpressブログをhugoに移行しnetlifyへのデプロイするまでにやったことリスト"/>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+<script type="application/javascript">
+var doNotTrack = false;
+if (!doNotTrack) {
+	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+	ga('create', 'UA-52997145-1', 'auto');
+	
+	ga('send', 'pageview');
+}
+</script>
+<script async src='https://www.google-analytics.com/analytics.js'></script>
+
+</head>
+<body class="body">
+	
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NL2B2H5"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo logo--mixed">
+		<a class="logo__link" href="/" title="バッカムブログ" rel="home">
+			<div class="logo__item logo__imagebox">
+					<img class="logo__img" src="/vrmonkey_1024_square-150x150.png">
+				</div><div class="logo__item logo__text">
+					<div class="logo__title">バッカムブログ</div>
+					<div class="logo__tagline">モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです</div>
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<h1 class="post__title">バッカムブログをWordpressからHugoへ移行しました</h1>
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
+	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg><span class="meta__text">backham</span>
+</div>
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2020-10-28T10:37:05&#43;09:00">2020-10-28</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/%E6%8A%80%E8%A1%93/" rel="category">技術</a>
+	</span>
+</div></div>
+		</header><div class="content post__content clearfix">
+			<p><a href="https://backham.me">弊社コーポレートサイト backham.me</a> がリニューアルされて<a href="https://netlify.com">netlify</a>に移行したのにあわせて、同ドメインのサブディレクトリで運用していたバッカムブログもnetlifyに移すことになりました。</p>
+<p>そしてnetlifyといえば静的サイトジェネレータ！ということでwordpressからhugoに移行しました。</p>
+<h2 id="hugoとは">hugoとは</h2>
+<figure><img src="/images/hugo-logo.png"
+         alt="hugo"/>
+</figure>
+
+<p><a href="https://gohugo.io/">https://gohugo.io/</a></p>
+<p>&ldquo;The world’s fastest framework for building websites&rdquo;</p>
+<p>世界一速くウェブサイトを作れるフレームワーク</p>
+<h2 id="hugo-セットアップ">hugo セットアップ</h2>
+<p>ほぼ<a href="https://gohugo.io/getting-started/quick-start/">オフィシャルのQuickStart</a>そのままです。</p>
+<p>自分のmacにhugoを入れます。brewを使います。</p>
+<p><code>$ brew install hugo</code></p>
+<p>確認</p>
+<p><code>$ hugo version</code></p>
+<h2 id="ブログの初期設定">ブログの初期設定</h2>
+<p>サイトを作る</p>
+<p><code>$ hugo new site backham_blog</code></p>
+<h2 id="テーマ追加">テーマ追加</h2>
+<p>使う<a href="https://themes.gohugo.io/">テーマ</a>を選んで<code>/themes</code>ディレクトリにclone。今回使ったのはmainroadというテーマです。</p>
+<p><code>$ cd themes</code></p>
+<p><code>$ git clone https://github.com/Vimux/Mainroad.git</code></p>
+<p>cloneしたテーマ自体もgit管理されているので、submoule化してそこもgit運用していくのがベストプラクティスらしいのですが、今回はテーマディレクトリの<code>.git</code>ディレクトリを消してhugoレポジトリに含めて管理しています。</p>
+<h2 id="サイトの設定">サイトの設定</h2>
+<p>ルートにある <code>config.toml</code> を編集</p>
+<p><code>theme = &quot;mainroad&quot;</code></p>
+<h2 id="その他の設定">その他の設定</h2>
+<p>サイト名、記事URLパターンなど <code>config.toml</code> にいろんな設定項目あります。<a href="https://github.com/Vimux/mainroad#configtoml-example">設定例</a>。</p>
+<p>cssは <code>/theme/使っているテーマ/assets</code></p>
+<p>テンプレートは <code>/theme/使っているテーマ/layout</code> 細かくモジュール化されています。</p>
+<h2 id="wordpressのデータをエクスポート">wordpressのデータをエクスポート</h2>
+<p>WordPress to Hugo Exporterを使います。</p>
+<p><a href="https://github.com/SchumacherFM/wordpress-to-hugo-exporter">https://github.com/SchumacherFM/wordpress-to-hugo-exporter</a></p>
+<p>上記のレポジトリからzipファイルをダウンロード。既存のwordpress管理画面でプラグインとして追加。有効にするとツールメニューに出てくるのでクリック。記事データが画像込みでダウンロードされてくるので保存。</p>
+<p>使うのはこの２つ↓</p>
+<pre><code>/posts ← 記事データ（mdファイル）
+/wp-content ← 画像
+</code></pre><p><code>posts</code>ディレクトリはルートに、<code>wp-content</code>は<code>images</code>にリネームして<code>static</code>フォルダに入れました。</p>
+<h2 id="記事内のタグパス置換">記事内のタグ、パス置換</h2>
+<p>imgタグ、aタグ、コード記述部分のバックティックなどをmarkdown形式に置換。あと画像パスも<code>images</code>に置換。</p>
+<p>vscodeの検索置換でやりました。ここが一番時間かかりました。</p>
+<h2 id="デプロイ">デプロイ</h2>
+<p>netlifyと連携させるレポジトリを新規作成。今回はbitbucketを使用。</p>
+<p>netlifyの管理画面でサイト追加。作ったレポジトリと連携。ビルド設定は以下でやりました。</p>
+<p>Build command: <code>hugo</code></p>
+<p>Publish directory: <code>public</code></p>
+<p>設定が完了すると初回のビルドが始まります。とりあえずランダムに振られたサブドメインで表示確認 → OK!</p>
+<h2 id="記事追加">記事追加</h2>
+<p><code>$ cd backham_blog</code></p>
+<p>レポジトリから最新をpull</p>
+<p>新規記事作成</p>
+<p><code>$ hugo new posts/hello-world.md</code></p>
+<p>生成されたmarkdownファイルに記事を書く。</p>
+<p>ちなみに、マークダウンファイルの先頭部分は記事のプロパティが記述されています。デフォルト設定は <code>/archetypes/default.md</code> に記載。今のところこんな感じ。</p>
+<pre><code>---
+type: post
+title: &quot;{{ replace .Name &quot;-&quot; &quot; &quot; | title }}&quot;
+slug: &quot;&quot;
+description: &quot;&quot;
+date: {{ .Date }}
+draft: true
+categories: [&quot;&quot;, &quot;&quot;]
+image: &quot;&quot;
+categories: [&quot;&quot;, &quot;&quot;]
+---
+</code></pre><p><code>type: post</code>が入ってないとブログ記事として扱われないようで、記事リストに上がってこなかった。</p>
+<p><code>slug:</code> はURLに使われる文字列。config.tomlで設定しています（後述）。空白時はtitleが使われる。URLに日本語使いたくない場合などに。</p>
+<p>本記事の場合は <code>slug: &quot;wordpress-to-hugo&quot;</code></p>
+<h2 id="ローカルで確認">ローカルで確認</h2>
+<p><code>$ hugo server -D</code></p>
+<p><code>-D</code>フラグで draft記事も表示される。</p>
+<h2 id="記事ステータスを公開にする">記事ステータスを公開にする</h2>
+<pre><code>draft: true
+↓
+draft: false
+</code></pre><h2 id="公開">公開</h2>
+<p>コミットして</p>
+<p><code>$ git push origin master</code></p>
+<hr>
+<h2 id="hugo独自のmarkdown">hugo独自の?markdown</h2>
+<h3 id="画像挿入">画像挿入</h3>
+<p><code>static/images</code> に画像保存して</p>
+<p><code>｛{&lt; figure src=&quot;/images/foo.png&quot; alt=&quot;foo&quot; width=&quot;100&quot; height=&quot;100&quot; &gt;}｝</code></p>
+<h3 id="画像タグ-リンク付き">画像タグ リンク付き</h3>
+<p><code>｛{&lt; figure link=&quot;https://blog.backham.me&quot; src=&quot;/images/foo.png&quot; &gt;}｝</code></p>
+<p>*｛｝を全角にしています。</p>
+<hr>
+<h2 id="ドメイン設定">ドメイン設定</h2>
+<p>サブドメイン<code>blog.backham.me</code>を今回作ったnetlifyのサイトに向ける。ちょっと待って表示を確認する。</p>
+<h2 id="旧ドメインからのリダイレクト">旧ドメインからのリダイレクト</h2>
+<pre><code>http://backham.me/blog
+↓
+https://blog.backham.me
+</code></pre><p>まずは、wordpressで使っていたパスと合わせる。<code>config.toml</code>にパーマリンク設定追加。</p>
+<pre><code>[permalinks]
+  posts = &quot;/:year/:month/:day/:slug/&quot;
+</code></pre><p><code>backham.me</code>からのリダイレクトなので、<code>backham.me</code>のレポジトリに <code>netlify.toml</code> 追加してリダイレクトルール記載。</p>
+<pre><code>[[redirects]]
+  from = &quot;/blog/*&quot;
+  to = &quot;https://blog.backham.me/:splat&quot;
+  status = 301
+  force = true
+</code></pre><p><code>*</code> が <code>:splat</code>部分に入って転送される。試しにgoogleさんにインデックスされている記事をクリックしてみる。転送された。</p>
+<h2 id="rssの登録">rssの登録</h2>
+<p>googleさんに記事が素早くインデックスされるように<a href="/2019/11/07/google-search-console/">サーチコンソール</a>にrssを登録する。</p>
+<p>postsのrssを発見。</p>
+<p><code>https://blog.backham.me/posts/index.xml</code></p>
+<p>ルート階層にもあった。サイト全体のコンテンツフィードはこちらになる模様。</p>
+<p><code>https://blog.backham.me/index.xml</code></p>
+<p>サーチコンソールに両方登録した。</p>
+<h2 id="感想">感想</h2>
+<ul>
+<li>記事の置換部分に手間がかかったが、その他は想像以上に簡単だった。</li>
+<li>管理画面にログインせずに<code>git push</code>でデプロイできるのは心地よい。</li>
+<li>今回はhugoの基本部分だけですが、気になっていたフレームワークに触る機会が持ててよかった。</li>
+<li>自分でセットアップすると記事書きたくなりますね😊</li>
+</ul>
+
+		</div>
+		<footer class="post__footer">
+			
+<div class="post__tags tags clearfix">
+	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+	<ul class="tags__list">
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/hugo/" rel="tag">hugo</a>
+		</li>
+	</ul>
+</div>
+		</footer>
+	</article>
+</main>
+
+
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="/2020/10/16/connect_theta_to_smartphone_via_wi-if/" rel="prev">
+			<span class="pager__subtitle">«&thinsp;Previous</span>
+			<p class="pager__title">THETAとスマホでWi-Fi接続できない場合の対処法</p>
+		</a>
+	</div>
+	<div class="pager__item pager__item--next">
+		<a class="pager__link" href="/2020/10/28/hugo-shortcode/" rel="next">
+			<span class="pager__subtitle">Next&thinsp;»</span>
+			<p class="pager__title">[hugo] ショートコードを使ってコードや動画を埋め込み</p>
+		</a>
+	</div>
+</nav>
+
+
+			</div>
+			
+		</div>
+		<footer class="footer">
+	<div class="container footer__container flex">
+		
+		<div class="footer__copyright">
+			&copy; 2023 Backham Co., Ltd..
+			<span class="footer__copyright-credits">Generated with <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> and <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> theme.</span>
+		</div>
+	</div>
+</footer>
+	</div>
+<script async defer src="/js/menu.js"></script>
+<script src="/js/custom.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async></script>
+</body>
+</html>

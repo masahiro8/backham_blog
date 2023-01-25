@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ブログ on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/%E3%83%96%E3%83%AD%E3%82%B0/</link>
+    <description>Recent content in ブログ on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Thu, 25 Nov 2021 09:41:00 +0900</lastBuildDate><atom:link href="https://blog.backham.me/tags/%E3%83%96%E3%83%AD%E3%82%B0/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mediumブログをはじめました</title>
+      <link>https://blog.backham.me/2021/11/25/medium-blog/</link>
+      <pubDate>Thu, 25 Nov 2021 09:41:00 +0900</pubDate>
+      
+      <guid>https://blog.backham.me/2021/11/25/medium-blog/</guid>
+      <description>バッカムブログのコンテンツを一部mediumブログに移行します。 このブログはhugoで運用しているのですが、非エンジニアのメンバーでも更新が</description>
+    </item>
+    
+  </channel>
+</rss>

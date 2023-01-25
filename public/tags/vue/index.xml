@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>vue on バッカムブログ</title>
+    <link>https://blog.backham.me/tags/vue/</link>
+    <description>Recent content in vue on バッカムブログ</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Thu, 26 Dec 2019 11:52:30 +0000</lastBuildDate><atom:link href="https://blog.backham.me/tags/vue/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>vue でまとめてwatchする</title>
+      <link>https://blog.backham.me/2019/12/26/vue-%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6watch%E3%81%99%E3%82%8B/</link>
+      <pubDate>Thu, 26 Dec 2019 11:52:30 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2019/12/26/vue-%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6watch%E3%81%99%E3%82%8B/</guid>
+      <description>created() { this.$watch( () =&amp;gt; [this.data1, this.data2], (newValue, oldValue) =&amp;gt; { if (JSON.stringify(newValue) !== JSON.stringify(oldValue)) { //何かしら変更があった場合 } } ); }</description>
+    </item>
+    
+    <item>
+      <title>bitbucket Webhooksでvueプロジェクトのデプロイとビルドを自動化</title>
+      <link>https://blog.backham.me/2019/12/18/bitbucket-webhooks%E3%81%A7vue%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%A8%E3%83%93%E3%83%AB%E3%83%89%E3%82%92%E8%87%AA%E5%8B%95/</link>
+      <pubDate>Wed, 18 Dec 2019 08:13:16 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2019/12/18/bitbucket-webhooks%E3%81%A7vue%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%A8%E3%83%93%E3%83%AB%E3%83%89%E3%82%92%E8%87%AA%E5%8B%95/</guid>
+      <description>Webhooksを設定 Bitbucketリポジトリの Settings &amp;amp;gt; Webhooks に遷移 Add webook をクリック titleとリクエスト先URLを入力 Triggers &amp;gt; Repository push にチェックが入って</description>
+    </item>
+    
+    <item>
+      <title>次のイベントループで関数を実行するいくつかの方法</title>
+      <link>https://blog.backham.me/2019/10/25/%E6%AC%A1%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A7%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B%E3%81%84%E3%81%8F%E3%81%A4%E3%81%8B%E3%81%AE/</link>
+      <pubDate>Fri, 25 Oct 2019 04:33:32 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2019/10/25/%E6%AC%A1%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A7%E9%96%A2%E6%95%B0%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B%E3%81%84%E3%81%8F%E3%81%A4%E3%81%8B%E3%81%AE/</guid>
+      <description>vue.jsだと、vue.nextTickでできる this.$nextTick(()=&amp;gt;{ ... }); Javascriptでよく使われるのはsetTimeout setTimeout(()=&amp;gt;{ ... },0) Promiseでもで</description>
+    </item>
+    
+    <item>
+      <title>vueでモバイル判定をする</title>
+      <link>https://blog.backham.me/2019/10/14/vue%E3%81%A7%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E5%88%A4%E5%AE%9A%E3%82%92%E3%81%99%E3%82%8B/</link>
+      <pubDate>Mon, 14 Oct 2019 00:09:58 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2019/10/14/vue%E3%81%A7%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E5%88%A4%E5%AE%9A%E3%82%92%E3%81%99%E3%82%8B/</guid>
+      <description>ユーザーエージェントで判定 isMobile.js ライブラリを追加 yarn add ismobilejs テンプレートで出し分けしたい場合 &amp;lt;template&amp;gt; &amp;lt;div v-if=&amp;quot;isMobile.phone&amp;quot;&amp;gt; &amp;lt;div&amp;gt;モバイルで表示&amp;lt;/div</description>
+    </item>
+    
+    <item>
+      <title>Vue.jsでWebサイトを作るときに使ったライブラリ</title>
+      <link>https://blog.backham.me/2019/10/02/vuejs/</link>
+      <pubDate>Wed, 02 Oct 2019 11:23:17 +0000</pubDate>
+      
+      <guid>https://blog.backham.me/2019/10/02/vuejs/</guid>
+      <description>Webサイトでよく見る動きや機能を追加しようとしたときに便利だった、実際に使ったライブラリのリストです。 vue-backtotop 名前の通り、トップに戻るボタンです</description>
+    </item>
+    
+  </channel>
+</rss>
