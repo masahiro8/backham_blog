@@ -1,16 +1,22 @@
 ---
 type: post
-title: "CSS Grid Layout"
-description: "CSSグリッドレイアウトで要素をタイル状に並べて表示。"
+title: "CSS Grid Layoutを使ったレスポンシブ対応のタイルレイアウト"
+description:
+  "一定の幅と高さのボックスを繰り返し表示するタイルレイアウトをCSS Grid
+  layoutを使って作ってみました。"
 slug: "css-grid-layout"
 date: 2025-06-12T16:36:31+09:00
 draft: false
 categories: ["技術"]
-images: ["/images/css-grid-layout_20250612.jpg"]
+images: ["/images/20250612_css-grid-layout.jpg"]
 tags: ["CSS", "Grid Layout"]
 ---
 
-タイル状に要素を画面に敷き詰めてレスポンシブ対応するため、CSS グリッドレイアウトについて調べてみました。
+一定の幅と高さのボックスを繰り返し表示するタイルレイアウトをレスポンシブ対応にするため、CSS Grid Layout について調べてみました。
+
+{{< figure src="/images/20250612_css-grid-layout.jpg" width="560" height="368" >}}
+
+---
 
 ## CSS Grid Layout（グリッドレイアウト） とは
 
@@ -18,107 +24,166 @@ CSS を用いて 2 次元のレイアウトを構築するための機能です�
 
 Flexbox は 1 次元（横または縦）のレイアウトに適しているのに対し、グリッドレイアウトは 2 次元のレイアウトに適しています。
 
-## Grid Layout の構成要素
+| 特徴             | Flexbox                                            | Grid Layout                                         |
+| ---------------- | -------------------------------------------------- | --------------------------------------------------- |
+| レイアウトの次元 | 1 次元（横または縦）                               | 2 次元（横と縦）                                    |
+| イメージ         | ![Flexboxのイメージ](/images/20250612_flexbox.jpg) | ![Grid Layoutのイメージ](/images/20250612_grid.jpg) |
 
+## グリッドレイアウトを理解するための基本的な概念・用語
+
+グリッドレイアウトは以下の要素で構成されています。
 Excel やスプレッドシートをイメージすると分かりやすいと思います。
 
-### グリッドコンテナ
+### 1. グリッドコンテナ
 
-Excel で例えると、**シート全体**。**表の外枠**の部分です。
+{{< figure src="/images/20250612_grid-container.jpg" width="360" height="196" >}}
 
-グリッドレイアウトを適用する親要素。
+**Excel で例えると、シート全体。表の外枠の部分**
 
-CSS で`display: grid;` または `display: inline-grid;` を指定することで、グリッドコンテナになります。
+- CSS で`display: grid;` または `display: inline-grid;` を指定することで、グリッドコンテナになります。
 
-### グリッドアイテム
+- グリッドコンテナ直下の子要素はグリッドアイテムになります。
+
+### 2. グリッドアイテム
+
+{{< figure src="/images/20250612_grid-items.jpg" width="360" height="196" >}}
 
 **各セルに入力されている「値や内容」**
 
-グリッドコンテナの中の直下の子要素。
+- グリッドコンテナ直下の子要素
 
-グリッドの各マス目に配置される要素です。
+### 3. グリッドライン
 
-### グリッドライン
+{{< figure src="/images/20250612_grid-lines.jpg" width="360" height="196" >}}
 
 **セルを区切る境界線**
 
-グリッドを構成する垂直および水平の線で、行と列を区切ります。
+- 1 本目から順番に自動的に番号がふられています。
 
-アイテムをどこからどこまで配置するかを、この「線の番号」で指定することもあります。
+- CSS では `grid-column-start` と `grid-column-end` を使用してグリッドアイテムが列の何本目から何本目のグリッドラインまで配置するか指定できます。
 
-### グリッドトラック
+**`grid-column-start` と `grid-column-end`の使用イメージ・例**
+
+{{< figure src="/images/20250612_grid-lines_02.jpg" width="360" height="196" >}}
+
+```CSS
+/* グリッドアイテム */
+.item {
+  /* 列の1本目から3本目のグリッドラインまで */
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+```
+
+### 4. グリッドトラック
+
+{{< figure src="/images/20250612_grid-tracks.jpg" width="360" height="196" >}}
 
 **行（row）や列（column）**
 
 - 列（grid column） = Excel の A 列, B 列 など
-
 - 行（grid row） = Excel の 1 行目, 2 行目 など
+- グリッドライン間に挟まれた帯状の領域
 
-グリッドライン間に挟まれた帯状の領域です。
+### 5. セル
 
-### セル
+{{< figure src="/images/20250612_grid-cell.jpg" width="360" height="196" >}}
 
 **1 つのマス（セル）**
 
-Excel の「A1」や「B3」といった、行と列の交差点にできる 1 つのマス目。
+- Excel の「A1」や「B3」といった、行と列の交差点にできる 1 つのマス目
+- グリッドアイテムを配置する最小の単位
 
-グリッドアイテムを配置する最小の単位。
+### 6. エリア
 
-### エリア
+{{< figure src="/images/20250612_grid-area.jpg" width="360" height="196" >}}
 
 **セルを結合した領域（複数セルを選択した範囲）**
 
-Excel で A1〜C2 までの 6 セルを選んで結合したような、複数のセルにまたがるエリアを指定できます。
+- Excel で A1〜C2 までの 6 セルを選んで結合したような、複数のセルにまたがるエリアを指定できます
+
+---
 
 ## タイル状のレイアウトを Grid Layout で作ってみる
 
-まずは 2 行 4 列の格子状に並べてみました。
+今回は 8 枚のタイルを 2 行 4 列に並べてみます。
 
-親要素 `.grid` に `display:grid;` にし、列の幅を指定します。
+目指すレイアウトのイメージはこちらの画像のような感じです。
+{{< figure src="/images/20250612_css-grid-layout.jpg" width="560" height="368" >}}
 
-親要素側にレイアウトの指定をまとめて書けるので便利だなと思いました。
+HTML は以下のような構造にしました。
+
+グリッドコンテナになる要素にクラス名 `.container`、グリッドアイテムになる要素にクラス名 `.item`を付けています。
+
+```HTML
+<!-- グリッドコンテナ -->
+<div class="container">
+  <!-- グリッドアイテム1 -->
+  <div class="item">
+    <div class="thumbnail"></div>
+    <div class="content">
+      <div class="title">記事タイトルがここに入ります</div>
+      <div class="date">2025年6月12日</div>
+    </div>
+  </div>
+
+  <!-- グリッドアイテム2〜8はグリッドアイテム1の繰り返しです。 -->
+</div>
+```
+
+まずは CSS で 4 列のレイアウトにしてみます。必要な設定は以下の 2 つです。
+
+- グリッドコンテナの定義： `display: grid;`
+- 列の数と幅の指定： `grid-template-columns`
+
+グリッドコンテナになる `.container` に設定します。
 
 ```CSS
 /* グリッドコンテナ */
-.grid {
-  display: grid;
-  /* 1列目から順番に1fr、1fr、1fr、1frの幅を指定 */
-  grid-template-columns: 1fr 1fr 1fr 1fr;
+.container {
+  display: grid; /* グリッドコンテナの定義 */
+  grid-template-columns: repeat(4, 1fr); /* 列の数と幅の指定 */
   gap: 1rem;
-  max-width: 1200px;
-  margin: auto;
 }
 ```
 
-各列に個別に幅のサイズ指定が必要な場合は上記の書き方で良いですが、
-`grid-template-columns: 1fr 1fr 1fr 1fr;` は 1fr を 4 回繰り返しているので以下のようにまとめて書くこともできます。
+### `grid-template-columns` についての補足
 
-```
-grid-template-columns: repeat(4, 1fr);
-```
+`grid-template-columns` は列の数と幅を定義できます。
+各列の幅を個別に設定することも、`repeat(繰り返し回数, 各列の幅)`を使用して全ての列に均一の幅を設定することもできます。
 
-### サンプル
+#### fr 単位について
 
-{{< codepen minaminami RNPyapz >}}
+`fr` は **"fraction（フラクション）" の略**で、「残りのスペースを ○ 等分する」という意味です。
+今回の `grid-template-columns: repeat(4, 1fr);` の場合は使える横幅を 4 等分して、各列が同じ幅になります。
+画面幅が変われば、各列の幅も自動で変化します。
+
+**grid-template-columns の使用イメージ：**
+
+{{< figure src="/images/20250612_grid-template-columns.webp" alt="grid-template-columnsの動作例" width="560" height="368" >}}
 
 ## タイル状のレイアウトをレスポンシブ対応する
 
-メディアクエリを使用し、画面幅に応じて `grid-template-columns` を変更するようにしました。スマホ表示の際は 2 列になるようにしています。
+メディアクエリを使用し、画面幅が 768px 未満の場合は 2 列表示にするようにしました。
+
+**スマホサイズでの 2 列表示のイメージ**
+{{< figure src="/images/20250612_css-grid-layout-sp.jpg" alt="" width="207" height="420" >}}
+
+**追加した CSS**
 
 ```CSS
 /* スマホ表示：画面幅が768px未満なら2列に */
 @media (max-width: 767px) {
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
+  .container {
+    grid-template-columns: repeat(2, 1fr); /* 2列表示 */
   }
 }
 ```
 
-ついでにタイルの縦横比固定、タイトルが 2 行を超えた場合は省略する、文字のサイズも画面幅に応じて可変にするなどの調整もしました。
-グリッドレイアウトの話題とは別になるので今回はそちらの部分の説明については省きます。
-
-画面の幅を広げたり縮めたりするとタイルの並び方、文字サイズが変わります。
+今回の記事ではグリッドレイアウトに関する部分のみピックアップして説明していますが、下記のサンプルの CodePen ではタイルの縦横比固定、タイトルが 2 行を超えた場合は省略する、文字のサイズも画面幅に応じて可変にするなどの調整も行っています。グリッドレイアウトの話題とは別になるので今回はそちらの部分の説明については省いていますが、何か参考になればと思います。また別の記事で紹介できたらと思います。
 
 ### サンプル
+
+画面の幅を広げたり縮めたりするとタイルの並び方、文字サイズが変わります。
 
 {{< codepen minaminami ZYGoOqN >}}
