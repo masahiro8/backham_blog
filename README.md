@@ -2,28 +2,34 @@ https://gohugo.io/getting-started/quick-start/
 
 # hugo セットアップ
 
-hugo入れる
+hugo を入れる
 
 `$ brew install hugo`
 
-backham_blogをpull
+※留意:バージョンが"hugo_0.85.0"であることを確認して下さい。
+
+- brew でのインストールが難しい場合は、curl でインストールできます。
+- Bash(curl -L https://github.com/gohugoio/hugo/releases/download/v0.85.0/hugo_extended_0.85.0_macOS-64bit.tar.gz -o hugo_0.85.0.tar.gz)
+
+backham_blog を pull
 `https://bitbucket.org/backhamfrontend/backham_blog/src/master/`
 
-
 # 記事追加
+
 `$ cd hugoのルート`
 
-レポジトリとりから最新をpullしておく。
+レポジトリとりから最新を pull しておく。
 
-mdファイル作成（hello-world部分がURLのパスになる）
+md ファイル作成（hello-world 部分が URL のパスになる）
 
 `$ hugo new posts/hello-world.md`
 
-生成されたmarkdownファイルに記事を書く。
+生成された markdown ファイルに記事を書く。
 
-- 生成されるデフォルトmdは `/archetypes/default.md` を編集
+- 生成されるデフォルト md は `/archetypes/default.md` を編集
 
 ### リンク挿入
+
 `[リンクテキスト](URL)`
 
 ### 画像挿入
@@ -36,9 +42,8 @@ mdファイル作成（hello-world部分がURLのパスになる）
 
 `{{< figure link="https://mahoumake.com/" src="/images/aaa.png" alt="" width="504" height="448" >}}`
 
-
-
 ### 記事ステータスを公開にする
+
 ```
 draft: true
 ↓
@@ -55,7 +60,6 @@ draft: false
 
 `$ git push origin master`
 
-
 # 初期設定
 
 ## テーマ追加
@@ -66,7 +70,7 @@ draft: false
 
 `$ git clone https://github.com/vimux/mainroad`
 
-config.tomlを編集
+config.toml を編集
 
 `theme = "mainroad"`
 
@@ -74,6 +78,4 @@ config.tomlを編集
 
 `config.toml` にいろんな設定項目あります。
 
-cssは `/theme/使っているテーマdir/assets`
-
-
+css は `/theme/使っているテーマdir/assets`
