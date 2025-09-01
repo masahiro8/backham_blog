@@ -1,8 +1,8 @@
 ---
 type: post
 title: "Tailwind CSS v4で動的クラス名が使えない？CSS変数とTypeScriptで解決する2つの方法"
-description: ""
-slug: ""
+description: "Tailwind CSS v3のtailwind.config.tsの動的クラス名をv4で使用する方法について"
+slug: "tailwind-v4-variable"
 date: 2025-09-01T10:40:02+09:00
 draft: false
 categories: ["技術"]
