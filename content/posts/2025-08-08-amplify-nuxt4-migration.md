@@ -10,7 +10,7 @@ images: ["/images/wp-content/uploads/2025/08/amplify_migration_from.jpg"]
 tags: ["Nuxt", "AWS Amplify", "Node.js", "pnpm", "TypeScript", "Miyagi"]
 ---
 
-{{< figure src="/images/wp-content/uploads/2025/08/amplify_migration_from.jpg" alt="Nuxt 3から4への移行とAWS AmplifyでのNode.js 22対応" class="aligncenter" width="800" height="800" >}}
+{{< figure src="/images/wp-content/uploads/2025/08/amplify_migration_from.jpg" alt="Nuxt 3から4への移行とAWS AmplifyでのNode.js 22対応" class="aligncenter" width="480" height="480" >}}
 
 ## 目次
 

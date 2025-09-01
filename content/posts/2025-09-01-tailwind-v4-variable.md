@@ -6,11 +6,11 @@ slug: "tailwind-v4-variable"
 date: 2025-09-01T10:40:02+09:00
 draft: false
 categories: ["技術"]
-images: ["/images/vrmonkey_1024_square-150x150.png"]
+images: ["/images/wp-content/uploads/2025/09/tailwind-v4-variable.jpg"]
 tags: ["TailwindCSS", "Tailwindv4", "CSS", "TypeScript", "Vue3", "miyagi"]
 ---
 
-{{< figure src="/images/wp-content/uploads/2025/09/tailwind-v4-variable.jpg" alt="Tailwind CSS v4 Migration" width="400" height="400" >}}
+{{< figure src="/images/wp-content/uploads/2025/09/tailwind-v4-variable.jpg" alt="Tailwind CSS v4 Migration" width="480" height="480" >}}
 
 #### はじめに
 
