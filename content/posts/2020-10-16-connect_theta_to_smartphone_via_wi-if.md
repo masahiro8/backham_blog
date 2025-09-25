@@ -15,7 +15,7 @@ categories:
 
 {{< figure src="/images/wp-content/uploads/2020/10/ad4d03b2387d8491ab2937b5a437ea49.png" alt="" width="422" height="558" >}}
 
-RICOH THETA V で 360 度画像の撮影を試みるも、THETA とスマホで Wi-Fi 接続が上手く接続できず、困りました。。
+Miyagi です。RICOH THETA V で 360 度画像の撮影を試みるも、THETA とスマホで Wi-Fi 接続が上手く接続できず、困りました。。
 
 **先に結論を書いておくと、THETA の Wi-fi 帯域を 5G に変更すること、ファームウェアを最新にすることがポイントでした。**
 

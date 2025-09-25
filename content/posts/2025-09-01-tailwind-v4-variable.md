@@ -14,7 +14,7 @@ tags: ["TailwindCSS", "Tailwindv4", "CSS", "TypeScript", "Vue3", "miyagi"]
 
 #### はじめに
 
-Tailwind CSS v4 への移行を進めていたところ、ちょっと困った問題に遭遇しました。。
+Miyagi です。Tailwind CSS v4 への移行を進めていたところ、ちょっと困った問題に遭遇しました。。
 今まで`tailwind.config.ts`で TypeScript を使って管理していた色定義が、v4 では`main.css`に移行することになったんです。設定ファイルが CSS ベースになることで高速化の恩恵は受けられるものの、TypeScript で動的にクラス名を生成していた部分が動かなくなってしまいました。
 
 例えば、こんな感じで`mode-${props.mode}`みたいな動的なクラス名を使っていたコードが、v4 では上手く動作しなくなったんです。

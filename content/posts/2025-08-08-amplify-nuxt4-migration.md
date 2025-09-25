@@ -31,7 +31,7 @@ tags: ["Nuxt", "AWS Amplify", "Node.js", "pnpm", "TypeScript", "Miyagi"]
 
 #### はじめに
 
-Nuxt 3 から Nuxt 4 にアップグレードを試したら、AWS Amplify のデプロイで思わぬところでハマってしまいました。。
+Miyagi です。Nuxt 3 から Nuxt 4 にアップグレードを試したら、AWS Amplify のデプロイで思わぬところでハマってしまいました。。
 特に Node.js 22 の`crypto.hash`エラーと pnpm の設定で苦戦したので、同じような問題に遭遇した方の参考になればと思い、解決までの道のりをまとめました。
 
 &nbsp;
