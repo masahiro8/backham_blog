@@ -6,10 +6,15 @@ slug: "wordpress-theme-development-local-environment-setup"
 date: 2025-09-25T18:05:47+09:00
 draft: false
 categories: ["技術"]
-images: ["/images/vrmonkey_1024_square-150x150.png"]
+images:
+  [
+    "/images/wp-content/uploads/2025/09/wordpress-theme-development-local-environment-setup.png",
+  ]
 tags:
   ["WordPress", "テーマ開発", "Local by Flywheel", "PHP", "Web開発", "miyagi"]
 ---
+
+{{< figure src="/images/wp-content/uploads/2025/09/wordpress-theme-development-local-environment-setup.png" alt="" width="480" height="480" >}}
 
 #### はじめに
 
