@@ -1,6 +1,6 @@
 ---
 type: post
-title: "第2回:Claude CodeでWordPress簡単なテーマをバイブコーディング"
+title: "第2回:Claude CodeでWordPressの簡単なテーマをバイブコーディング実装"
 description: "Claude Codeを使ってWordPressテーマを実際に開発！WordPress Loopの実装から記事詳細ページ作成まで、AIプロンプトで効率的にテーマ開発を進める手順を詳しく解説します。"
 slug: "wordpress-mini-theme-development-claude-code-vibe-coding"
 date: 2025-09-26T16:35:20+09:00
