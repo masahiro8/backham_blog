@@ -17,7 +17,7 @@ tags: ["WordPress", "PHP", "テーマ開発", "Claude Code", "miyagi"]
 
 #### はじめに
 
-昨日は [Local by Flywheel で開発環境を構築](https://blog.backham.me/2025/09/25/wordpress-theme-development-local-environment-setup/)しました。第２回目にして、今日は"テーマファイル"を作成していきます。とにかく最短で目標達成！細かな付随する知識は後から学習していきます。Claude Code による**WordPress のテーマ開発をバイブコーディング！** プロンプトで指示しながら初めての最小テーマの作成を目指します。
+Miyagi です。昨日は [Local by Flywheel で開発環境を構築](https://blog.backham.me/2025/09/25/wordpress-theme-development-local-environment-setup/)しました。第２回目にして、今日は"テーマファイル"を作成していきます。とにかく最短で目標達成！細かな付随する知識は後から学習していきます。Claude Code による**WordPress のテーマ開発をバイブコーディング！** プロンプトで指示しながら初めての最小テーマの作成を目指します。
 
 #### 目次
 
