@@ -365,13 +365,6 @@ AI 支援ツールは強力ですが、**「開発を加速するツール」で
 
 WordPress 開発では、「技術的に優れている」と「実用的に効率的」は別物です。適切なツールを適切な場面で選ぶ判断力が、プロジェクト成功の鍵となります。
 
-{{< figure class="wp-image-807 alignleft" src="/images/wp-content/uploads/2020/03/vrmonkey_1024_square.png" alt="" width="100" height="100" srcset="http://blog.backham.me/blog/wp-content/uploads/2020/03/vrmonkey_1024_square.png 1024w, http://blog.backham.me/blog/wp-content/uploads/2020/03/vrmonkey_1024_square-150x150.png 150w, http://blog.backham.me/blog/wp-content/uploads/2020/03/vrmonkey_1024_square-768x768.png 768w" sizes="(max-width: 100px) 100vw, 100px" >}}
-
-&nbsp;
-
-最後まで読んでいただき、ありがとうございました！\
-この記事が少しでもお役に立てれば嬉しいです。良い開発ライフを！
-
 #### 参考
 
 - [Sage 11 公式サイト](https://roots.io/sage/) - Roots
@@ -380,3 +373,10 @@ WordPress 開発では、「技術的に優れている」と「実用的に効�
 - [Understrap GitHub](https://github.com/understrap/understrap)
 
 **注記:** 本記事の情報は 2025 年 10 月 7 日時点のものです。最新情報は各公式サイトをご確認ください。
+
+{{< figure class="wp-image-807 alignleft" src="/images/wp-content/uploads/2020/03/vrmonkey_1024_square.png" alt="" width="100" height="100" srcset="http://blog.backham.me/blog/wp-content/uploads/2020/03/vrmonkey_1024_square.png 1024w, http://blog.backham.me/blog/wp-content/uploads/2020/03/vrmonkey_1024_square-150x150.png 150w, http://blog.backham.me/blog/wp-content/uploads/2020/03/vrmonkey_1024_square-768x768.png 768w" sizes="(max-width: 100px) 100vw, 100px" >}}
+
+&nbsp;
+
+最後まで読んでいただき、ありがとうございました！\
+この記事が少しでもお役に立てれば嬉しいです。良い開発ライフを！
