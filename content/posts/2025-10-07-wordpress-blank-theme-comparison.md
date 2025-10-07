@@ -7,13 +7,11 @@ date: 2025-10-07T11:15:03+09:00
 draft: false
 categories: ["技術"]
 images:
-  [
-    "static/images/wp-content/uploads/2025/10/wordpress-blank-theme-comparison.png",
-  ]
+  ["/images/wp-content/uploads/2025/10/wordpress-blank-theme-comparison_2.png"]
 tags: ["WordPress", "Sage", "テーマ開発", "Web開発", "miyagi"]
 ---
 
-{{< figure src="/images/wp-content/uploads/2025/10/wordpress-blank-theme-comparison.png" alt="" width="480" height="480" >}}
+{{< figure src="/images/wp-content/uploads/2025/10/wordpress-blank-theme-comparison_2.png" alt="" width="480" height="480" >}}
 
 #### はじめに
 
