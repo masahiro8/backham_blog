@@ -2,7 +2,8 @@ baseurl = "https://blog.backham.me"
 title = "バッカムブログ"
 languageCode = "ja"
 hasCJKLanguage = "true"
-paginate = "10" # Number of posts per page
+[pagination]
+  pagerSize = "10" # Number of posts per page
 theme = "mainroad"
 # disqusShortname = "" # Enable Disqus comments by entering your Disqus shortname
 googleAnalytics = "UA-52997145-1" # Enable Google Analytics by entering your tracking id
