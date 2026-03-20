@@ -8,7 +8,7 @@ draft: true
 tags: ["about"]
 images: ["/images/ocean.jpg"]
 categories: ["会社紹介", "PR"]
-tags: ["AR", "mahoumake"]
+# tags: ["AR", "mahoumake"]
 ---
 
 この記事は[バッカム紹介シリーズ](/categories/会社紹介/)の第 5 回目です。
