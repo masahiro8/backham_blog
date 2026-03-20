@@ -87,3 +87,7 @@ googleAnalytics = "UA-52997145-1" # Enable Google Analytics by entering your tra
 # [[Params.widgets.social.custom]]
 #   title = "My Home Page"
 #   url = "http://example.com"
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
