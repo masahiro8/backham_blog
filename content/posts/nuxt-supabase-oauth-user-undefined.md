@@ -1,5 +1,7 @@
 ---
+type: "post"
 title: "Nuxt.js + SupabaseでGoogle OAuthログイン後にuseSupabaseUser()がundefinedになる問題を解決した話"
+slug: "nuxt-supabase-oauth-user-undefined"
 date: 2026-03-20T12:20:00+09:00
 draft: false
 categories: ["Nuxt.js", "Supabase"]
