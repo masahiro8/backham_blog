@@ -8,6 +8,9 @@ categories: ["Nuxt.js", "Supabase"]
 tags: ["Vue", "TypeScript", "OAuth", "Troubleshooting"]
 ---
 
+<div style="border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; background-color: #f8fafc; font-size: 0.9em; margin-bottom: 24px; color: #475569;">
+  <strong>※本記事は、実際に発生した開発トラブルの解決事例に基づき、構成および執筆に生成AIを使用しています。記載内容は技術者による実機検証・レビュー済みですが、ご利用の際は環境に合わせて十分な検証を行ってください。</strong>
+</div>
 
 ## はじめに
 
@@ -238,3 +241,7 @@ if (session) {
 この問題は`@nuxtjs/supabase`のバージョンや実装環境によって発生しない場合もあります。しかし、OAuth認証後のセッション管理で問題が発生した際の対処法として知っておくと役立つと思います！
 
 何か質問や他の解決方法があれば、コメントで教えてください 👋
+
+<div style="border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; background-color: #f8fafc; font-size: 0.9em; margin-top: 32px; color: #475569;">
+  <strong>※本記事は、実際に発生した開発トラブルの解決事例に基づき、構成および執筆に生成AIを使用しています。記載内容は技術者による実機検証・レビュー済みですが、ご利用の際は環境に合わせて十分な検証を行ってください。</strong>
+</div>
