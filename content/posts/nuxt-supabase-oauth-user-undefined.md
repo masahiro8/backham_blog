@@ -8,7 +8,6 @@ categories: ["Nuxt.js", "Supabase"]
 tags: ["Vue", "TypeScript", "OAuth", "Troubleshooting"]
 ---
 
-# Nuxt.js + SupabaseでGoogle OAuthログイン後にuseSupabaseUser()がundefinedになる問題を解決した話
 
 ## はじめに
 
