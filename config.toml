@@ -1,94 +1,57 @@
 baseurl = "https://blog.backham.me"
 title = "バッカムブログ"
 languageCode = "ja"
-hasCJKLanguage = "true"
-theme = "mainroad"
-# disqusShortname = "" # Enable Disqus comments by entering your Disqus shortname
-googleAnalytics = "UA-52997145-1" # Enable Google Analytics by entering your tracking id
+hasCJKLanguage = true
+theme = "PaperMod"
+googleAnalytics = "UA-52997145-1"
 
-[pagination]
-  pagerSize = 10
+[outputs]
+  home = ["HTML", "RSS", "JSON"] # 検索用のJSON出力を有効化する
 
-[Author] # Used in authorbox
-  name = "backham"
-  bio = ""
-  avatar = "vrmonkey_1024_square-150x150.png"
+[params]
+  mainSections = ["posts", "post"]
+  env = "production"
+  description = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです"
+  author = "backham"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowToc = true
+  TocOpen = false
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true # モダンなコードコピーボタン
+  ShowWordCount = true
 
-[permalinks]
-  posts = "/:year/:month/:day/:slug/"
+  [params.homeInfoParams]
+    Title = "バッカムブログ"
+    Content = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカムの技術ブログです。"
 
-[Params]
-  subtitle = "" # Deprecated in favor of .Site.Params.logo.subtitle
-  description = "backhamの技術ブログです" # Site description. Used in meta description
-  copyright = "Backham Co., Ltd." # Footer copyright holder, otherwise will use site title
-  opengraph = true # Enable OpenGraph if true
-  schema = true # Enable Schema
-  twitter_cards = true # Enable Twitter Cards if true
-  readmore = false # Show "Read more" button in list if true
-  authorbox = false # Show authorbox at bottom of pages if true
-  toc = false # Enable Table of Contents
-  pager = true # Show pager navigation (prev/next links) at the bottom of pages if true
-  post_meta = ["author", "date", "categories", "translations"] # Order of post meta information
-  mainSections = ["post", "blog", "news"] # Specify section pages to show on home page and the "Recent articles" widget
-  dateformat = "2006-01-02" # Change the format of dates
-  mathjax = true # Enable MathJax
-  mathjaxPath = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.6/MathJax.js" # Specify MathJax path
-  mathjaxConfig = "TeX-AMS-MML_HTMLorMML" # Specify MathJax config
-  googleFontsLink = "https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700" # Load Google Fonts
-  customCSS = ["css/custom.css"] # Include custom CSS files
-  customJS = ["js/custom.js"] # Include custom JS files
-  images = ["vrmonkey_1024_square-150x150.png"] # OGP, twitter card用のデフォルト画像
+  [[params.socialIcons]]
+    name = "twitter"
+    url = "https://twitter.com/backhamInfo"
+  [[params.socialIcons]]
+    name = "instagram"
+    url = "https://instagram.com/backhamInfo"
 
-[Params.style.vars]
-  highlightColor = "#aaa" # Override color vars in style.css
-  linkColor = 'steelblue'
-  dividerColor = "#eee"
+[menu]
+  [[menu.main]]
+    identifier = "search"
+    name = "検索 (Search)"
+    url = "search/"
+    weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "タグ (Tags)"
+    url = "tags/"
+    weight = 20
 
-  # Override font-family sets. Secondary font-family set responsible for pre, code, kbd, and samp tags font
-  # Take care of different quotes OR escaping symbols in these params if necessary
-  fontFamilyPrimary = "'Open Sans', Helvetica, Arial, sans-serif"
-  fontFamilySecondary = "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
-
-[Params.logo]
-  image = "vrmonkey_1024_square-150x150.png" # Logo image. Path relative to "static"
-  title = "バッカムブログ" # Logo title, otherwise will use site title
-  subtitle = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです" # Logo subtitle
-
-[Params.sidebar]
-  home = "right" # Configure layout for home page
-  list = "left"  # Configure layout for list pages
-  single = false # Configure layout for single pages
-  # Enable widgets in given order
-  widgets = ["search", "categories", "taglist", "social", "recent", "languages"]
-  # alternatively "ddg-search" can be used, to search via DuckDuckGo
-  # widgets = ["ddg-search", "categories", "taglist", "social", "recent", "languages"]
-
-# [Params.widgets]
-#   recent_num = 5 # Set the number of articles in the "Recent articles" widget
-#   tags_counter = false # Enable counter for each tag in "Tags" widget
-
-[Params.widgets.social]
-#   # Enable parts of social widget
-#   facebook = "username"
-  twitter = "backhamInfo"
-  instagram = "backhamInfo"
-#   linkedin = "username"
-#   telegram = "username"
-#   github = "username"
-#   gitlab = "username"
-#   bitbucket = "username"
-#   email = "example@example.com"
-
-# # Custom social links
-# [[Params.widgets.social.custom]]
-#   title = "Youtube"
-#   url = "https://youtube.com/user/username"
-#   icon = "youtube.svg" # Optional. Path relative to "layouts/partials"
-
-# [[Params.widgets.social.custom]]
-#   title = "My Home Page"
-#   url = "http://example.com"
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+
+[pagination]
+  pagerSize = 10
+
+[permalinks]
+  posts = "/:year/:month/:day/:slug/"
