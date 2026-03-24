@@ -17,7 +17,17 @@
 		{{- end }}
 		{{- partial "post_toc.html" . -}}
 		<div class="content post__content clearfix">
+			{{- if .Params.ai_generated }}
+			<div style="border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; background-color: #f8fafc; font-size: 0.9em; margin-bottom: 24px; color: #475569;">
+			  <strong>※本記事は、実際に発生した開発トラブルの解決事例に基づき、構成および執筆に生成AIを使用しています。記載内容は技術者による実機検証・レビュー済みですが、ご利用の際は環境に合わせて十分な検証を行ってください。</strong>
+			</div>
+			{{- end }}
 			{{ .Content }}
+			{{- if .Params.ai_generated }}
+			<div style="border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; background-color: #f8fafc; font-size: 0.9em; margin-top: 32px; color: #475569;">
+			  <strong>※本記事は、実際に発生した開発トラブルの解決事例に基づき、構成および執筆に生成AIを使用しています。記載内容は技術者による実機検証・レビュー済みですが、ご利用の際は環境に合わせて十分な検証を行ってください。</strong>
+			</div>
+			{{- end }}
 		</div>
 		{{- if .Params.tags }}
 		<footer class="post__footer">
