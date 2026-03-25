@@ -3,7 +3,6 @@ title = "バッカムブログ"
 languageCode = "ja"
 hasCJKLanguage = true
 theme = "PaperMod"
-googleAnalytics = "UA-52997145-1"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"] # 検索用のJSON出力を有効化する
