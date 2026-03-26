@@ -3,7 +3,7 @@ type: post
 title: "【デプロイテスト】サンプル記事 - 動作確認用"
 description: "デプロイチェック用のサンプル記事です。確認後に削除してください。"
 slug: "deploy-check-sample"
-date: 2026-03-26T15:06:42+09:00
+date: 2026-03-25T15:06:42+09:00
 draft: false
 categories: ["テスト"]
 images: ["/images/vrmonkey_1024_square-150x150.png"]
