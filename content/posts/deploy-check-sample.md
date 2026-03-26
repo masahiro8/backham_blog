@@ -1,12 +1,13 @@
 ---
-type: "post"
+type: post
 title: "【デプロイテスト】サンプル記事 - 動作確認用"
+description: "デプロイチェック用のサンプル記事です。確認後に削除してください。"
 slug: "deploy-check-sample"
-date: 2026-03-26T12:00:00+09:00
+date: 2026-03-26T15:06:42+09:00
 draft: false
 categories: ["テスト"]
+images: ["/images/vrmonkey_1024_square-150x150.png"]
 tags: ["deploy", "test"]
-description: "デプロイチェック用のサンプル記事です。確認後に削除してください。"
 ---
 
 ## この記事について
@@ -35,10 +36,6 @@ console.log(greeting);
 ### 引用
 
 > これはブロック引用のテストです。
-
-### 画像（なし）
-
-画像は含めていませんが、レイアウトが崩れないことを確認します。
 
 ---
 
