@@ -4,7 +4,6 @@ languageCode = "ja"
 hasCJKLanguage = true
 theme = "mainroad"
 paginate = 10
-googleAnalytics = "UA-52997145-1"
 
 [Author]
   name = "backham"
@@ -18,6 +17,8 @@ googleAnalytics = "UA-52997145-1"
   pager = true
   post_meta = ["date", "categories"]
   mainSections = ["posts", "post"]
+  googleTagManager = "GT-PHXZ9QN"
+  googleAnalytics4 = "G-HN4G2KBN79"
 
 [Params.logo]
   subtitle = "技術ブログ"
