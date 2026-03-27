@@ -6,10 +6,11 @@ hugo を入れる
 
 `$ brew install hugo`
 
-※留意:バージョンが"hugo_0.85.0"であることを確認して下さい。
+※留意:バージョンが v0.158.0 以上であることを確認して下さい。（Netlify のビルド環境に合わせるため）
 
-- brew でのインストールが難しい場合は、curl でインストールできます。
-- Bash(curl -L https://github.com/gohugoio/hugo/releases/download/v0.85.0/hugo_extended_0.85.0_macOS-64bit.tar.gz -o hugo_0.85.0.tar.gz)
+`$ hugo version`
+
+動作確認済み: `hugo v0.158.0+extended+withdeploy darwin/arm64 BuildDate=2026-03-16T17:42:04Z VendorInfo=Homebrew`
 
 backham_blog を pull
 `https://bitbucket.org/backhamfrontend/backham_blog/src/master/`
