@@ -17,7 +17,7 @@ tags: ["WordPress", "GeneratePress", "Astra", "Claude Code", "AI開発", "miyagi
 
 #### はじめに
 
-Miyagi です！本日は、**PHP 7.4 環境での AI 支援開発における GeneratePress と Astra の比較**について書きたいと思います。
+Miyagi です。本日は、**PHP 7.4 環境での AI 支援開発における GeneratePress と Astra の比較**について書きたいと思います。
 
 前回の記事「[【2025 年版】WordPress ブランクテーマ徹底比較：適切な選び方と技術選定のポイント](https://blog.backham.me/2025/10/07/2025-10-17-wordpress-blank-theme-comparison/)」では、Sage 11、GeneratePress、Astra、そして 0 ベース開発を比較しました。理想的な環境であれば、Sage 11 のモダン開発体験は非常に魅力的です。
 

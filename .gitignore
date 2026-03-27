@@ -48,5 +48,9 @@ Thumbs.db
 *.mov
 *.wmv
 
+# Hugo
+public/
+.hugo_build.lock
+
 # Claude Code
 .claude/settings.local.json
