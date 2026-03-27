@@ -2,35 +2,35 @@ baseurl = "https://blog.backham.me"
 title = "バッカムブログ"
 languageCode = "ja"
 hasCJKLanguage = true
-theme = "PaperMod"
+theme = "mainroad"
+paginate = 10
+googleAnalytics = "UA-52997145-1"
 
-[outputs]
-  home = ["HTML", "RSS", "JSON"] # 検索用のJSON出力を有効化する
+[Author]
+  name = "backham"
+  bio = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカム"
 
-[params]
-  mainSections = ["posts", "post"]
-  env = "production"
+[Params]
   description = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです"
-  author = "backham"
-  defaultTheme = "auto"
-  ShowReadingTime = true
-  ShowToc = true
-  TocOpen = false
-  ShowBreadCrumbs = true
-  ShowPostNavLinks = true
-  ShowCodeCopyButtons = true # モダンなコードコピーボタン
-  ShowWordCount = true
+  opengraph = true
+  readmore = true
+  authorbox = true
+  pager = true
+  post_meta = ["date", "categories"]
+  mainSections = ["posts", "post"]
 
-  [params.homeInfoParams]
-    Title = "バッカムブログ"
-    Content = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカムの技術ブログです。"
+[Params.logo]
+  subtitle = "技術ブログ"
 
-  [[params.socialIcons]]
-    name = "twitter"
-    url = "https://twitter.com/backhamInfo"
-  [[params.socialIcons]]
-    name = "instagram"
-    url = "https://instagram.com/backhamInfo"
+[Params.sidebar]
+  home = "right"
+  list = "right"
+  single = "right"
+  widgets = ["search", "recent", "categories", "taglist"]
+
+[Params.widgets]
+  recent_num = 5
+  tags_counter = true
 
 [menu]
   [[menu.main]]
