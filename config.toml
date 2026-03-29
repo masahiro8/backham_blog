@@ -18,6 +18,7 @@ paginate = 10
   post_meta = ["date", "categories"]
   mainSections = ["posts", "post"]
   googleTagManager = "GT-PHXZ9QN"
+  googleAnalytics = "G-7DTMDXXZ0F"
 
 [Params.logo]
   subtitle = "技術ブログ"
@@ -54,7 +55,3 @@ paginate = 10
 
 [permalinks]
   posts = "/:year/:month/:day/:slug/"
-
-[services]
-  [services.googleAnalytics]
-    id = "G-7DTMDXXZ0F"
