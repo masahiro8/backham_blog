@@ -293,7 +293,7 @@ Vue 2 → Vue 3 の移行は、Vue 本体よりも **周辺ライブラリの破
 
 これから移行を考えている方の参考になれば幸いです。
 
-{{< figure class="wp-image-807 alignleft" src="/images/wp-content/uploads/2020/03/vrmonkey_1024_square.png" alt="Miyagi" width="100" height="100" srcset="/images/wp-content/uploads/2020/03/vrmonkey_1024_square.png 1024w, /images/wp-content/uploads/2020/03/vrmonkey_1024_square-150x150.png 150w, /images/wp-content/uploads/2020/03/vrmonkey_1024_square-768x768.png 768w" sizes="(max-width: 100px) 100vw, 100px" >}}
+{{< figure class="wp-image-807 alignleft" src="/images/wp-content/uploads/2020/03/vrmonkey_1024_square.png" alt="vrmonkey" width="100" height="100" srcset="/images/wp-content/uploads/2020/03/vrmonkey_1024_square.png 1024w, /images/wp-content/uploads/2020/03/vrmonkey_1024_square-150x150.png 150w, /images/wp-content/uploads/2020/03/vrmonkey_1024_square-768x768.png 768w" sizes="(max-width: 100px) 100vw, 100px" >}}
 
 &nbsp;
 
