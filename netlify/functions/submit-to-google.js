@@ -1,5 +1,4 @@
 const { google } = require('googleapis');
-const axios = require('axios');
 const { parseStringPromise } = require('xml2js');
 
 // Google Indexing APIのスコープ
@@ -39,8 +38,9 @@ exports.handler = async function(event, context) {
 
     // サイトマップからURLを取得
     const sitemapUrl = 'https://blog.backham.me/sitemap.xml';
-    const response = await axios.get(sitemapUrl);
-    const sitemap = await parseStringPromise(response.data);
+    const response = await fetch(sitemapUrl);
+    const sitemapText = await response.text();
+    const sitemap = await parseStringPromise(sitemapText);
 
     // URLを抽出（最新の10件のみ送信）
     const urls = sitemap.urlset.url
@@ -54,27 +54,35 @@ exports.handler = async function(event, context) {
     const results = [];
     for (const url of urls) {
       try {
-        const res = await axios.post(
+        const res = await fetch(
           'https://indexing.googleapis.com/v3/urlNotifications:publish',
           {
-            url: url,
-            type: 'URL_UPDATED'
-          },
-          {
+            method: 'POST',
             headers: {
               'Content-Type': 'application/json',
               'Authorization': `Bearer ${jwtClient.credentials.access_token}`
-            }
+            },
+            body: JSON.stringify({
+              url: url,
+              type: 'URL_UPDATED'
+            })
           }
         );
-        results.push({ url, status: 'success', data: res.data });
+
+        const data = await res.json();
+
+        if (!res.ok) {
+          throw new Error(JSON.stringify(data));
+        }
+
+        results.push({ url, status: 'success', data });
         console.log(`成功: ${url}`);
       } catch (error) {
-        console.error(`エラー: ${url}`, error.response?.data || error.message);
+        console.error(`エラー: ${url}`, error.message);
         results.push({
           url,
           status: 'error',
-          error: error.response?.data || error.message
+          error: error.message
         });
       }
     }

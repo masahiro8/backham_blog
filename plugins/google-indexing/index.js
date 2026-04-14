@@ -1,22 +1,26 @@
 module.exports = {
   onSuccess: async ({ utils }) => {
-    const axios = require('axios');
-
     console.log('デプロイ成功 - Google Indexing APIを呼び出しています...');
 
     try {
-      const response = await axios.post(
+      const response = await fetch(
         'https://blog.backham.me/.netlify/functions/submit-to-google',
-        {},
-        { timeout: 60000 }
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          }
+        }
       );
 
-      console.log('Google Indexing API呼び出し成功:');
-      console.log(JSON.stringify(response.data, null, 2));
+      const data = await response.json();
 
-      if (response.data.summary) {
-        console.log(`成功: ${response.data.summary.success}件`);
-        console.log(`エラー: ${response.data.summary.error}件`);
+      console.log('Google Indexing API呼び出し成功:');
+      console.log(JSON.stringify(data, null, 2));
+
+      if (data.summary) {
+        console.log(`成功: ${data.summary.success}件`);
+        console.log(`エラー: ${data.summary.error}件`);
       }
     } catch (error) {
       console.error('Google Indexing API呼び出しエラー:', error.message);
