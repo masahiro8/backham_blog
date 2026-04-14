@@ -55,3 +55,8 @@ paginate = 10
 
 [permalinks]
   posts = "/:year/:month/:day/:slug/"
+
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = 0.5
