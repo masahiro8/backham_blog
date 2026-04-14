@@ -11,3 +11,6 @@
 [[plugins]]
   package = "@netlify/plugin-functions-install-core"
 
+[[plugins]]
+  package = "./plugins/google-indexing"
+
