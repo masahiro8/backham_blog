@@ -52,5 +52,9 @@ Thumbs.db
 public/
 .hugo_build.lock
 
+# Environment variables
+.env
+.env.local
+
 # Claude Code
 .claude/settings.local.json

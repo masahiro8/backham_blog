@@ -1,0 +1,16 @@
+{
+  "name": "backham-blog",
+  "version": "1.0.0",
+  "description": "バッカムブログ - Hugo static site with Google Indexing API",
+  "scripts": {
+    "build": "hugo",
+    "dev": "hugo server -D"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "googleapis": "^130.0.0",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {},
+  "private": true
+}

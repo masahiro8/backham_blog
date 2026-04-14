@@ -1,3 +1,13 @@
+[build]
+  command = "hugo && npm install"
+  publish = "public"
+  functions = "netlify/functions"
+
 [build.environment]
   HUGO_VERSION = "0.158.0"
+  NODE_VERSION = "18"
+
+# デプロイ成功後にGoogle Indexing APIを呼び出す
+[[plugins]]
+  package = "@netlify/plugin-functions-install-core"
 

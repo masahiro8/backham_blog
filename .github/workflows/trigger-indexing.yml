@@ -1,0 +1,34 @@
+name: Google Indexing API Trigger
+
+on:
+  # mainブランチへのpush時に実行
+  push:
+    branches:
+      - master
+    paths:
+      - 'content/**'
+
+  # 手動実行も可能
+  workflow_dispatch:
+
+jobs:
+  trigger-indexing:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Wait for Netlify deployment
+        run: sleep 60
+
+      - name: Trigger Google Indexing API
+        run: |
+          echo "Google Indexing APIを呼び出しています..."
+          response=$(curl -s -X POST "https://blog.backham.me/.netlify/functions/submit-to-google")
+          echo "$response"
+
+          # レスポンスをチェック（オプション）
+          if echo "$response" | grep -q "error"; then
+            echo "エラーが発生した可能性があります"
+            exit 1
+          fi
+
+          echo "完了しました！"
