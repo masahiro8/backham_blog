@@ -1,5 +1,6 @@
 ---
 title: "The same bug came back three times. The AI kept fixing one copy"
+slug: "the-same-bug-came-back-three-times"
 date: 2026-12-28T23:30:00+09:00
 draft: false
 type: post
