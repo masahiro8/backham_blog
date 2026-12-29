@@ -1,7 +1,7 @@
 ---
 title: "Nine services ran old code for up to 18 days after the merge"
 slug: "nine-services-ran-old-code"
-date: 2026-12-30T10:00:00+09:00
+date: 2026-12-30T08:00:00+09:00
 draft: false
 type: post
 categories: ["技術"]
