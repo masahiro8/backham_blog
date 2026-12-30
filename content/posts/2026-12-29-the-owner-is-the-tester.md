@@ -6,7 +6,6 @@ draft: false
 type: post
 categories: ["技術"]
 tags: ["UX", "frontend", "AI", "testing"]
-ai_generated: true
 ---
 
 This is a story about frontend and UX testing for an in-house product still under development. The shape of a home screen could not be settled in a design document. So on 3 December 2026, an AI agent put a simple version on screen, and the human owner tried it. Over the next two days, the owner gave 10 changes. The agent fixed them, finished the work, and merged it on 4 December.
@@ -74,5 +73,3 @@ The prototype was not a throwaway, and the finish was not optional. Keeping it i
 3. **Write the finish list on day one.** Decide which specifications will change, which tests will be added, and what reviews will run once the tester says "fixed."
 
 Prototyping moved review and tests later, but it did not remove them. The owner tested the screen; the agent finished the code. The two days worked because both sides did their part.
-
-If you want to check the public surface of a site before launch, [checks](https://ismyappok.com/en/checks?utm_source=devto&utm_medium=article&utm_campaign=owner-is-the-tester) collects the things easy to miss.
