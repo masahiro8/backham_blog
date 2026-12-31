@@ -4,7 +4,7 @@ slug: "the-ai-asked-permission-for-every-bug"
 date: 2027-01-01T08:20:00+09:00
 draft: false
 type: post
-categories: ["技術"]
+categories: ["Engineering"]
 tags: ["AI", "agents", "software development", "programming"]
 ai_generated: true
 ---

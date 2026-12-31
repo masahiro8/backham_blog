@@ -1,16 +1,16 @@
-baseurl = "https://blog.backham.me"
-title = "バッカムブログ"
-languageCode = "ja"
-hasCJKLanguage = true
+baseURL = "https://blog.backham.me/"
 theme = "mainroad"
 paginate = 10
+
+defaultContentLanguage = "ja"
+defaultContentLanguageInSubdir = false
+hasCJKLanguage = true
 
 [Author]
   name = "backham"
   bio = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカム"
 
 [Params]
-  description = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです"
   opengraph = true
   readmore = true
   authorbox = true
@@ -27,23 +27,60 @@ paginate = 10
   home = "right"
   list = "right"
   single = "right"
-  widgets = ["search", "recent", "categories", "taglist"]
+  widgets = ["search", "recent", "categories", "taglist", "languages"]
 
 [Params.widgets]
   recent_num = 5
   tags_counter = true
 
-[menu]
-  [[menu.main]]
-    identifier = "search"
-    name = "検索 (Search)"
-    url = "search/"
-    weight = 10
-  [[menu.main]]
-    identifier = "tags"
-    name = "タグ (Tags)"
-    url = "tags/"
-    weight = 20
+[languages]
+  [languages.ja]
+    languageCode = "ja"
+    languageName = "日本語"
+    contentDir = "content/ja"
+    title = "バッカムブログ"
+    weight = 1
+
+    [languages.ja.params]
+      description = "モバイルVR、AR、フロントエンド開発をしている株式会社バッカムのブログです"
+
+    [languages.ja.params.logo]
+      subtitle = "技術ブログ"
+
+    [[languages.ja.menu.main]]
+      identifier = "search"
+      name = "検索 (Search)"
+      url = "search/"
+      weight = 10
+    [[languages.ja.menu.main]]
+      identifier = "tags"
+      name = "タグ (Tags)"
+      url = "tags/"
+      weight = 20
+
+  [languages.en]
+    languageCode = "en"
+    languageName = "English"
+    contentDir = "content/en"
+    title = "Backham Blog"
+    weight = 2
+
+    [languages.en.params]
+      description = "Engineering blog by Backham Co., Ltd. — mobile VR, AR, and frontend development."
+
+    [languages.en.params.logo]
+      subtitle = "Engineering blog"
+
+    [[languages.en.menu.main]]
+      identifier = "search"
+      name = "Search"
+      url = "search/"
+      weight = 10
+    [[languages.en.menu.main]]
+      identifier = "tags"
+      name = "Tags"
+      url = "tags/"
+      weight = 20
 
 [markup]
   [markup.goldmark]

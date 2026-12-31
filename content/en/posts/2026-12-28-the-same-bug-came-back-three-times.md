@@ -4,7 +4,7 @@ slug: "the-same-bug-came-back-three-times"
 date: 2026-12-28T23:30:00+09:00
 draft: false
 type: post
-categories: ["技術"]
+categories: ["Engineering"]
 tags: ["AI", "software design", "debugging", "DRY"]
 ai_generated: true
 ---

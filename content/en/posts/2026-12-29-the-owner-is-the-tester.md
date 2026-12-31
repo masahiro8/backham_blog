@@ -4,7 +4,7 @@ slug: "the-owner-is-the-tester"
 date: 2026-12-29T09:10:00+09:00
 draft: false
 type: post
-categories: ["技術"]
+categories: ["Engineering"]
 tags: ["UX", "frontend", "AI", "testing"]
 ---
 

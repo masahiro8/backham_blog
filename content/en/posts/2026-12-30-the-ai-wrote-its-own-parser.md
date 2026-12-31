@@ -4,7 +4,7 @@ slug: "the-ai-wrote-its-own-parser"
 date: 2026-12-30T10:30:00+09:00
 draft: false
 type: post
-categories: ["技術"]
+categories: ["Engineering"]
 tags: ["AI", "agents", "programming", "software design"]
 ai_generated: true
 ---

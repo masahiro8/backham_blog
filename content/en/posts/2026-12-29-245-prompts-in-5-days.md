@@ -4,7 +4,7 @@ slug: "245-prompts-in-5-days"
 date: 2026-12-29T09:00:00+09:00
 draft: false
 type: post
-categories: ["技術"]
+categories: ["Engineering"]
 tags: ["AI", "UX", "frontend", "design"]
 ai_generated: true
 ---

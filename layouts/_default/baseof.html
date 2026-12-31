@@ -8,6 +8,18 @@
 	<title>{{ block "title" . }}{{ if not .IsHome }}{{ .Title }} - {{ end }}{{ .Site.Title }}{{ end }}</title>
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="{{ if .IsHome }}{{ .Site.Params.description }}{{ else }}{{ .Params.Description }}{{ end }}">
+	<link rel="canonical" href="{{ .Permalink }}">
+	{{- if hugo.IsMultilingual }}
+	{{- $translations := .AllTranslations }}
+	{{- if gt (len $translations) 1 }}
+	{{- range $translations }}
+	<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
+	{{- end }}
+	{{- range $translations }}{{ if eq .Language.Lang "ja" }}
+	<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+	{{- end }}{{ end }}
+	{{- end }}
+	{{- end }}
 
 	{{- partial "custom_head.html" . -}}
 
