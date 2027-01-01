@@ -33,15 +33,10 @@
 		{{ template "_internal/twitter_cards.html" . }}
 	{{- end }}
 
-	{{- $googleFontsLink := .Site.Params.googleFontsLink | default "https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700" }}
-	{{- if hasPrefix $googleFontsLink "https://fonts.googleapis.com/" }}
+	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="dns-prefetch" href="//fonts.googleapis.com">
-	<link rel="dns-prefetch" href="//fonts.gstatic.com">
-	<link rel="stylesheet" {{ printf `href="%s"` $googleFontsLink | safeHTMLAttr }}>
-	{{- end }}
-
-	{{ $style := resources.Get "css/style.css" | resources.ExecuteAsTemplate "css/style.css" . -}}
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+JP:wght@400;700&family=Outfit:wght@600&family=Shippori+Mincho:wght@400;500;700&display=swap">
+	{{ $style := resources.Get "css/site.css" | fingerprint -}}
 	<link rel="stylesheet" href="{{ $style.RelPermalink }}">
 	{{ range .Site.Params.customCSS -}}
 	<link rel="stylesheet" href="{{ . | relURL }}">
@@ -53,25 +48,15 @@
 
 	<link rel="shortcut icon" href="{{ "favicon.ico" | relURL }}">
 </head>
-<body class="body">
+<body>
 	{{- partial "custom_body_start.html" . -}}
-	<div class="container container--outer">
-		{{ partial "header" . }}
-		<div class="wrapper flex">
-			<div class="primary">
-			{{ block "main" . }}
-				{{ with .Content }}
-				<div class="content main__content clearfix">
-					{{ . }}
-				</div>
-				{{ end }}
-			{{ end }}
-			</div>
-			{{ partial "sidebar.html" . }}
-		</div>
-		{{ partial "footer" . }}
+	{{ partial "header.html" . }}
+	<div class="sheet" tabindex="-1">
+		{{ block "main" . }}<main class="content">{{ .Content }}</main>{{ end }}
+		{{ partial "footer.html" . }}
 	</div>
-<script async defer src="{{ "js/menu.js" | relURL }}"></script>
+{{ $js := slice (resources.Get "js/vendor/lenis.min.js") (resources.Get "js/transition.js") | resources.Concat "js/site.js" | fingerprint -}}
+<script defer src="{{ $js.RelPermalink }}"></script>
 {{ range .Site.Params.customJS -}}
 <script src="{{ . | relURL }}"></script>
 {{- end }}

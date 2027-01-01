@@ -1,0 +1,6 @@
+{{- /* サイト名は、日本語ページでも英語サイトの表記を使う（config.toml の languages.en） */ -}}
+{{- $en := (index (where .Site.Home.AllTranslations "Language.Lang" "en") 0).Site -}}
+<header class="site-header">
+	<a class="site-header__name" href="{{ "" | relLangURL }}" rel="home" lang="en">{{ $en.Title }} <span>/ {{ $en.Params.logo.subtitle }}</span></a>
+	{{ partial "menu.html" . }}
+</header>

@@ -1,0 +1,9 @@
+<footer class="site-footer">
+	{{- if not .IsHome }}
+	<form class="site-search" role="search" method="get" action="https://google.com/search">
+		<input type="search" name="q" placeholder="{{ T "search_placeholder" }}" aria-label="{{ T "search_placeholder" }}">
+		<input type="hidden" name="sitesearch" value="{{ .Site.BaseURL }}">
+	</form>
+	{{- end }}
+	<small>&copy; {{ now.Format "2006" }} {{ .Site.Params.copyright | default .Site.Title }}</small>
+</footer>

@@ -1,0 +1,29 @@
+{{ define "ai-note" }}
+<p class="ai-note">※本記事は、実際に発生した開発トラブルの解決事例に基づき、構成および執筆に生成AIを使用しています。記載内容は技術者による実機検証・レビュー済みですが、ご利用の際は環境に合わせて十分な検証を行ってください。</p>
+{{ end }}
+{{ define "main" }}
+<main>
+	<article class="post">
+		<header class="post__header">
+			<div class="post__sticky">
+				<h1 class="post__title">{{ .Title }}</h1>
+				{{ with .Params.lead }}<p class="post__lead">{{ . }}</p>{{ end }}
+				<p class="post__meta">{{ partial "post_date.html" . }}<span>{{ partial "post_categories.html" . }}</span></p>
+				{{ with .GetTerms "tags" }}
+				<ul class="post__tags">{{ range . }}<li><a href="{{ .RelPermalink }}" rel="tag">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+				{{ end }}
+			</div>
+		</header>
+		<div class="post__body">
+			{{ with .Params.thumbnail }}<img src="{{ . | relURL }}" alt="">{{ end }}
+			{{ partial "post_toc.html" . }}
+			{{ if .Params.ai_generated }}{{ template "ai-note" . }}{{ end }}
+			<div class="content">{{ .Content }}</div>
+			{{ if .Params.ai_generated }}{{ template "ai-note" . }}{{ end }}
+			{{ partial "authorbox.html" . }}
+			{{ partial "pager.html" . }}
+			{{ partial "comments.html" . }}
+		</div>
+	</article>
+</main>
+{{ end }}

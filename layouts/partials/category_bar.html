@@ -1,0 +1,8 @@
+{{- $current := .RelPermalink -}}
+{{- $home := .Site.Home -}}
+<nav class="category-bar" aria-label="{{ T "categories_title" }}">
+	<a href="{{ $home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ if eq .Site.Language.Lang "ja" }}すべて{{ else }}All{{ end }}</a>
+	{{- range .Site.Taxonomies.categories.ByCount }}
+	<a href="{{ .Page.RelPermalink }}"{{ if eq .Page.RelPermalink $current }} aria-current="page"{{ end }}>{{ .Page.LinkTitle }}</a>
+	{{- end }}
+</nav>

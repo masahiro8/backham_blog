@@ -1,0 +1,4 @@
+<a class="entry" href="{{ .RelPermalink }}">
+	<span class="entry__meta">{{ partial "post_date.html" . }}<span>{{ range $i, $p := .GetTerms "categories" }}{{ if $i }}, {{ end }}{{ .LinkTitle }}{{ end }}</span></span>
+	<h2 class="entry__title">{{ .Title }}</h2>
+</a>

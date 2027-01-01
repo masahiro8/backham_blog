@@ -1,0 +1,1 @@
+{{- range $i, $p := .GetTerms "categories" }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}" rel="category">{{ .LinkTitle }}</a>{{ end -}}

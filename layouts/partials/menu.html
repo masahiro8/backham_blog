@@ -1,36 +1,11 @@
-{{- if .Site.Menus.main }}
-<nav class="menu">
-	<button class="menu__btn" aria-haspopup="true" aria-expanded="false" tabindex="0">
-		<span class="menu__btn-title" tabindex="-1">{{ T "menu_label" }}</span>
-	</button>
-	<ul class="menu__list">
-		{{- $currentNode := . }}
-		{{- range .Site.Menus.main }}
-		{{- if .Name }}
-		{{- $itemURL := .URL }}
-		{{- if not (or (hasPrefix $itemURL "http://") (hasPrefix $itemURL "https://") (hasPrefix $itemURL "/") (hasPrefix $itemURL "#")) }}
-			{{- $itemURL = $itemURL | relLangURL }}
-		{{- end }}
-		<li class="menu__item{{ if or ($currentNode.IsMenuCurrent "main" .) ($currentNode.HasMenuCurrent "main" .) }} menu__item--active{{ end }}">
-			<a class="menu__link" href="{{ $itemURL }}">
-				{{ .Pre }}
-				<span class="menu__text">{{ .Name }}</span>
-				{{ .Post }}
-			</a>
-		</li>
-		{{- end }}
-		{{- end }}
-		{{- if hugo.IsMultilingual }}
+<nav class="site-nav">
+	<a href="{{ "tags/" | relLangURL }}">{{ if eq .Site.Language.Lang "ja" }}タグ{{ else }}Tags{{ end }}</a>
+	{{- if hugo.IsMultilingual }}
+	{{- $lang := .Site.Language.Lang }}
+	<span class="site-nav__lang">
 		{{- range .Site.Home.AllTranslations }}
-		<li class="menu__item{{ if eq .Language.Lang $currentNode.Site.Language.Lang }} menu__item--active{{ end }}">
-			<a class="menu__link" href="{{ .RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.Lang }}">
-				<span class="menu__text">{{ .Language.Lang | upper }}</span>
-			</a>
-		</li>
+		<a href="{{ .RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Lang $lang }} aria-current="true"{{ end }}>{{ .Language.Lang | upper }}</a>
 		{{- end }}
-		{{- end }}
-	</ul>
+	</span>
+	{{- end }}
 </nav>
-{{ else -}}
-<div class="divider"></div>
-{{- end }}

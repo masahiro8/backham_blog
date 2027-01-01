@@ -1,0 +1,15 @@
+{{ define "main" }}
+<main>
+	<h1 class="wordmark"><span>BACKHAM</span></h1>
+	<div class="columns">
+		{{ partial "category_bar.html" . }}
+		<div class="columns__main">
+			<div class="entries">
+			{{- $paginator := .Paginate (where .Site.RegularPages "Type" "in" .Site.Params.mainSections) }}
+			{{- range $paginator.Pages }}{{ .Render "summary" }}{{ end }}
+			</div>
+			{{ partial "pagination.html" . }}
+		</div>
+	</div>
+</main>
+{{ end }}
